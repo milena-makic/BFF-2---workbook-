@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<style>
+		@font-face {
+		font-family: 'Stag Sans Web';
+		src:url('../css/fonts/StagSansBookWeb.woff') format('woff'),
+		url('../css/fonts/StagSansBookWeb.ttf') format('truetype');
+		font-weight:  400;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'Stag Sans Web';
+		src:url('../css/fonts/StagSansSemiboldWeb.woff') format('woff'),
+		 url('../css/fonts/tagSansSemiboldWeb.ttf') format('truetype');
+		font-weight:  600;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'Stag Sans Web';
+		src:url('../css/fonts/StagSansLightWeb.woff') format('woff'),
+		url('../css/fonts/StagSansLightWeb.ttf') format('truetype');
+		font-weight:  300;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'mmAsap Bold';
+		src:url('../css/fonts/mmAsap-Bold.otf') format('opentype');
+		font-weight:  700;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'mmAsap';
+		src:url('../css/fonts/mmAsap-Regular.otf') format('opentype');
+		font-weight:  400;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'CFAsty Book';
+		src:url('../css/fonts/CFAstyStd-Book_0.otf') format('opentype');
+		font-weight:  400;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'CFAsty';
+		src:url('../css/fonts/CFAstyStd-Medium_0.otf') format('opentype');
+		font-weight:  300;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'CFAstyPro';
+		src:url('../css/fonts/CFAstyPro-Medium.otf') format('opentype');
+		font-weight:  300;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'CFAsty Primary Medium';
+		src:url('../css/fonts/CFAstyPrimary-Medium.otf') format('opentype');
+		font-weight:  normal;
+		font-style:   normal;
+		font-stretch: normal;}
+
+		@font-face {
+		font-family: 'CFAsty Primary Book';
+		src:url('../css/fonts/CFAstyPrimary-Book.otf') format('opentype');
+		font-weight:  normal;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+		font-family: 'CFAsty Primary Bold';
+		src:url('../css/fonts/CFAstyPrimary-Bold.otf') format('opentype');
+		font-weight:  bold;
+		font-style:   normal;
+		font-stretch: normal;}
+		
+		@font-face {
+			font-family: 'Comic Sans';
+			src: url('../css/fonts/comic_0.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		
+		@font-face {
+			font-family: 'Comic Sans Bold';
+			src: url('../css/fonts/comicbd_0.ttf') format('truetype');
+			font-weight: normal;
+			font-style: normal;
+		}
+		
+		@font-face {
+			font-family: 'VAG Rounded Std Light';
+			src: url('../css/fonts/vagroundedstd-light.otf') format('opentype');
+			font-weight: normal;
+			font-style: normal;
+		}
+	</style>
+	<meta charset="utf-8">	
+	<script src="../js/jquery.js"></script>
+	<script src="../js/r.js"></script>
+	<script src="../js/WB/Module10.js"></script>	
+	<script src="../js/tools.js"></script>
+	<script src="../js/confetti/confetti.min.js"></script>
+	<script src="../js/framefunctions.js"></script>
+
+	<link rel="stylesheet" type="text/css" href="../css/style.css">
+
+</head>
+<body>
+
+<div class="IWB primary">
+	<!-- white-curtain for animation -->
+<div class="white-curtain">
+	<div class="MM-logo">
+<svg  x="0px" y="0px"width="51.94px" height="42.25px" viewBox="0 0 51.94 42.25">
+<g>
+	<path fill="#FF0000" d="M27.695,13.745c0.02-5.727,4.665-10.409,10.394-10.409c5.745,0,10.401,4.655,10.401,10.397V34.34
+		c-2.539-2.879-6.26-4.7-10.401-4.7c-4.137,0-7.853,1.821-10.394,4.695V13.745z M24.243,13.745v20.59
+		c-2.538-2.874-6.256-4.695-10.396-4.695c-4.141,0-7.857,1.821-10.396,4.7V13.733c0-5.742,4.654-10.397,10.396-10.397
+		C19.577,3.336,24.223,8.019,24.243,13.745 M28.013,40.804c1.146-4.499,5.223-7.827,10.076-7.827c4.858,0,8.93,3.304,10.072,7.802
+		c0.191,0.857,0.937,1.473,1.853,1.473c1.063,0,1.925-0.861,1.925-1.926V13.79c0-7.604-6.211-13.791-13.85-13.791
+		c-5.208,0-9.756,2.884-12.118,7.133c-2.364-4.249-6.911-7.133-12.123-7.133c-7.636,0-13.846,6.187-13.846,13.791v26.535
+		c0,1.064,0.84,1.926,1.902,1.926c0.9,0,1.652-0.615,1.867-1.447c1.145-4.499,5.221-7.827,10.076-7.827
+		c4.854,0,8.936,3.328,10.08,7.827c0.295,0.843,1.084,1.447,2.031,1.447C26.908,42.251,27.711,41.645,28.013,40.804"/>
+</g>
+</svg>
+	</div>
+	<div class="exitbtn">
+		<svg width="22px" height="22px" viewBox="0 0 22 22" class="curtExit">
+			<polygon fill="black" points="10.999,14.088 3.09,21.999 0.003,18.911 7.912,11.001 0,3.086 3.087,0 11.001,7.914 18.913,0 
+				22,3.086 14.086,11.001 21.998,18.911 18.911,22 "></polygon>
+		</svg>
+	</div>
+
+</div>
+<div class="loadingGif">
+		<div class="loader" id="loader-1">
+			<div class="loadingText">Loading</div>
+		</div>
+
+	
+	</div>
+	
+	
+
+<div class="mainWrapper">
+
+<div class="mainImg"><img src="../Images/Main/logo.png"/></div>
+		<div class="mainSvgs">
+		
+			
+			
+			<!-- <svg width="304px" height="72px" viewBox="0 0 304 72" class="tSvg">
+				<path fill="transparent" d="M266.097,59.621l34.369-46.853c4.88-6.652,15.622-12.095,23.872-12.095H61.464     c-8.25,0-18.992,5.442-23.872,12.095L3.223,59.621c-4.88,6.652-2.122,12.095,6.128,12.095h282.874     C283.975,71.716,281.217,66.273,286.097,59.621z" ></path>
+				<text x="265" y="36" fill="white" text-anchor="end" class="mType">Student's Book</text>
+			</svg> -->
+			
+				<span class="mType">Student's Book</span>
+				<span class="mModule"></span>
+			
+			
+			
+			
+			</div>
+		<div class="moduleInfos">
+			<div class="mBook"><img src="../Images/Main/logo.png"/></div>
+			<div><span class="mType"></span>
+			
+			
+			
+						
+			
+			
+			
+			</div>
+			<div><span class="mModule"></span>
+			
+			
+			
+			
+			
+			
+			</div>
+			<div><span class="lessons"></span>
+			
+			
+			</div>		
+		</div>	
+	<div class="leftCorrelation correlation">
+
+		</div>
+		
+	<div class="rightCorrelation correlation">
+
+	</div>
+	
+	<div class="leftReference reference">
+		
+	</div>
+	
+	<div class="rightReference reference">
+		
+	</div>
+
+	<div class="main mainBg">
+		
+			
+		
+		
+		
+		
+		<div class="container">
+			
+		</div>
+		
+		<div class="scroll">
+			<div class="scrollHandle"></div>
+		</div>
+		
+		<div class="justScroll">
+				<div class="justScrollHandle"></div>
+		</div>
+		<div class="justHide"></div>
+		<div class="justificationWrapper">
+			
+				<div class="justMask"></div>
+				<div class="keyMask"></div>
+				<div class="justSound"></div>
+			
+		<audio><source src="" type="audio/mpeg"></audio>
+			
+		</div>
+		
+		
+		<div class="salonShadow"></div>
+		
+		
+		
+		
+		
+		
+		
+	</div>
+	
+	
+	
+	
+</div>
+<div class="interactivePanel">
+			<div class="interactiveCheck">
+				<div style="position: relative;top: 44%;transform: translateY(-50%);"><span>check</span></div>
+			</div>
+			<svg width="60px" height="40px" class="interactiveShow" viewbox="0 0 60 40">
+			
+				<rect width="60" height="40" rx="20" style="fill:#d8dfdf"/>
+				
+				<path d="M33.14,13.51a7.14,7.14,0,0,0-9.58,3.32,7.25,7.25,0,0,0,3.29,9.65,7.15,7.15,0,0,0,9.59-3.31A7.25,7.25,0,0,0,33.14,13.51Z" style="fill:#00a4ae"/>
+				
+				<path d="M50.34,18.73A23.78,23.78,0,0,0,29.93,7.79,24,24,0,0,0,9.67,18.93a2,2,0,0,0,0,2.13,24,24,0,0,0,40.67-.23A2,2,0,0,0,50.34,18.73ZM29.93,28.28A20.13,20.13,0,0,1,13.68,20a20.11,20.11,0,0,1,16.25-8.28,20.08,20.08,0,0,1,16.41,8.06A20.11,20.11,0,0,1,29.93,28.28Z" style="fill:#00a4ae"/>
+				
+				<path d="M34.15,18.05a2.42,2.42,0,1,1-2.42-2.44A2.42,2.42,0,0,1,34.15,18.05Z" style="fill:#fff"/>
+			</svg>
+			
+			<svg width="60px" height="40px" class="interactiveReset" viewbox="0 0 60 40">
+			
+				<rect width="60" height="40" rx="20" style="fill:#d9e0e0"/>
+				
+				<path d="M11.66,12.66a2.32,2.32,0,0,1,3.29.47L16.36,15A17,17,0,0,1,24.87,4.83a16.79,16.79,0,0,1,22.61,7.56A17,17,0,0,1,40,35.15a16.66,16.66,0,0,1-18.72-2.44,2.38,2.38,0,0,1-.19-3.35,2.33,2.33,0,0,1,3.32-.2,12,12,0,0,0,13.46,1.75,12.28,12.28,0,0,0,5.41-16.4A12.12,12.12,0,0,0,27,9.06a12.39,12.39,0,0,0-6,6.83l2.11-1.61A2.37,2.37,0,0,1,26,18.07l-6.57,5a2.33,2.33,0,0,1-3.28-.48l-5-6.6A2.42,2.42,0,0,1,11.66,12.66Z" style="fill:#ff007d"/>
+			</svg>
+			<span class="interactiveCorrect">
+				<span>5</span>
+				<svg width="49.1px" height="42.1px" viewBox="0 0 49.1 42.1">
+					<path style="fill:#64E164;" d="M5.8,8.8c-4.9,1.8-6,2.8-5.7,6.1c0.5,3.1,10.5,19,16,23.7c5.5,4.6,6.5,5.1,12.5-0.9C33.7,32,48.4,11.3,49.1,7
+						c0.3-4.7-9.5-6.7-12.2-7c-2.8-0.3-5.3,4.7-6.5,8c-1.2,3.2-7.8,16.1-8.1,16.9c-0.3,0.8-5.7-8.3-7.3-11.3C11.4,6.6,10.6,7.1,5.8,8.8z
+						"/>
+					<path style="opacity:0.23;fill:#040328;" d="M0.4,16.2c0.7-1.3,2.3-2.1,5.3-3.2c4.9-1.8,5.6-2.3,9.2,4.7c1.6,3,7,12.1,7.3,11.3c0.3-0.8,6.9-13.7,8.1-16.9
+						c1.1-3.3,3.7-8.3,6.5-8c2.3,0.2,9.3,1.7,11.5,4.8C48.7,8.1,49,7.5,49.1,7c0.3-4.7-9.5-6.7-12.2-7c-2.8-0.3-5.3,4.7-6.5,8
+						c-1.2,3.2-7.8,16.1-8.1,16.9c-0.3,0.8-5.7-8.3-7.3-11.3c-3.5-7-4.3-6.5-9.2-4.7c-4.9,1.8-6,2.8-5.7,6.1C0.1,15.2,0.2,15.6,0.4,16.2
+						z"/>
+				</svg>
+			</span>
+			<span class="interactiveWrong">
+				<span>6</span>
+				<svg width="42.1px" height="41.8px" viewBox="0 0 42.1 41.8">
+					<path style="fill:#FF0000;" d="M41.3,29.9c-1.6-1.9-5.7-5.2-10.1-8.9c4.1-3.5,8.3-7.1,10.2-9.4C45.2,7.1,32.8,0,32.8,0
+						c-3.4-0.2-5.9,3.6-10.7,10.1c-0.3,0.4-0.7,0.9-1.1,1.4c-0.4-0.5-0.8-0.9-1.1-1.4C15.2,3.6,12.7-0.2,9.3,0C9.3,0-3,7.1,0.7,11.7
+						c1.9,2.3,6.1,5.9,10.2,9.4C6.6,24.7,2.4,28,0.8,29.9c-3.2,3.9,3.6,10.3,7.1,11.7c3.5,1.3,9.4-6.7,13.1-11.2
+						c3.7,4.5,9.6,12.5,13.1,11.2C37.7,40.3,44.5,33.8,41.3,29.9z"/>
+					<path style="fill:#151607;opacity:0.23;" d="M9.3,4.1C12.7,4,15.2,7.7,20,14.3c0.3,0.5,0.7,0.9,1.1,1.4c0.4-0.5,0.8-0.9,1.1-1.4C26.9,7.7,29.4,4,32.8,4.1
+						c0,0,6.5,3.7,8.6,7.5C45.1,7.1,32.8,0,32.8,0c-3.4-0.2-5.9,3.6-10.7,10.1c-0.3,0.4-0.7,0.9-1.1,1.4c-0.4-0.5-0.8-0.9-1.1-1.4
+						C15.2,3.6,12.7-0.2,9.3,0C9.3,0-3,7.1,0.7,11.7C2.8,7.9,9.3,4.1,9.3,4.1z"/>
+					<path style="fill:#151607;opacity:0.23;" d="M42.1,31.6c0-0.1,0-0.1-0.1-0.2c0-0.2-0.1-0.4-0.2-0.5c0-0.1-0.1-0.1-0.1-0.2c-0.1-0.2-0.3-0.5-0.4-0.7
+						c-1.6-1.9-5.7-5.2-10-8.8c-0.4,0.5-0.5,1.7-0.1,4.1c4.3,3.6,8.5,6.9,10.1,8.9c0.1,0.2,0.2,0.3,0.3,0.5l0,0
+						c0.2-0.6,0.4-1.1,0.5-1.6c0-0.1,0-0.2,0-0.3c0-0.1,0-0.3,0-0.4C42.1,32,42.1,31.8,42.1,31.6z"/>
+					<path style="fill:#151607;opacity:0.23;" d="M10.9,21.1c-0.8,0.7-1.6,1.4-2.4,2l0,0c-0.4,0.3-0.8,0.6-1.1,0.9c-0.1,0-0.1,0.1-0.2,0.1
+							c-0.4,0.3-0.7,0.6-1.1,0.9c-0.1,0-0.1,0.1-0.2,0.1C5.6,25.5,5.3,25.8,5,26c0,0-0.1,0.1-0.1,0.1c-0.3,0.3-0.6,0.5-0.9,0.8
+							C3.9,27,3.9,27,3.8,27.1c-0.3,0.3-0.6,0.5-0.8,0.7c0,0-0.1,0.1-0.1,0.1c-0.2,0.2-0.5,0.4-0.7,0.6c0,0-0.1,0.1-0.1,0.1
+							c-0.2,0.2-0.4,0.4-0.6,0.6c0,0-0.1,0.1-0.1,0.1c-0.2,0.2-0.4,0.4-0.5,0.6c-0.2,0.2-0.3,0.4-0.4,0.7c0,0.1-0.1,0.1-0.1,0.2
+							c-0.1,0.2-0.1,0.4-0.2,0.5c0,0.1,0,0.1-0.1,0.2C0,31.8,0,32,0,32.2c0,0.1,0,0.3,0,0.4c0,0.1,0,0.2,0,0.3c0.1,0.5,0.2,1.1,0.5,1.6
+							l0,0c0.1-0.2,0.2-0.3,0.3-0.5c1.6-1.9,5.7-5.2,10.1-8.9C10.9,24.8,12.1,21,10.9,21.1z"/>
+				</svg>
+			</span>
+		
+		
+		</div>
+
+
+<div class="extraInfo">
+			<div class="extraInfoCenter">
+				<div class="playBtnWrapper audioBtn">
+					<svg width="70px" height="70px" viewBox="0 0 70 70">
+						<defs>
+							<linearGradient id="playCircle" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+								<stop  offset="0" style="stop-color:#D9E0E0"/>
+								<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+								<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+								<stop  offset="1" style="stop-color:#B1A6A3"/>
+							</linearGradient>
+							<linearGradient id="playStroke" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+								<stop  offset="0" style="stop-color:#D9E0E0"/>
+								<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+								<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+								<stop  offset="1" style="stop-color:#B1A6A3"/>
+							</linearGradient>
+							<linearGradient id="playCircleP" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+								<stop  offset="0" style="stop-color:#D9E0E0"/>
+								<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+								<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+								<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+								<stop  offset="1" style="stop-color:#15B7FB"/>
+							</linearGradient>
+							<linearGradient id="playStrokeP" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+								<stop  offset="0" style="stop-color:#D9E0E0"/>
+								<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+								<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+								<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+								<stop  offset="1" style="stop-color:#15B7FB"/>
+							</linearGradient>
+						</defs>
+						<g class="gPlayCircle">
+							<path d="M68.7,35c0,18.6-15.1,33.7-33.7,33.7C16.4,68.7,1.3,53.6,1.3,35C1.3,16.4,16.4,1.3,35,1.3
+							C53.6,1.3,68.7,16.4,68.7,35z"/>
+							<path d="M35,70C15.7,70,0,54.3,0,35C0,15.7,15.7,0,35,0c19.3,0,35,15.7,35,35C70,54.3,54.3,70,35,70z M35,2.7
+							C17.2,2.7,2.7,17.2,2.7,35c0,17.8,14.5,32.3,32.3,32.3c17.8,0,32.3-14.5,32.3-32.3C67.3,17.2,52.8,2.7,35,2.7z"/>
+						</g>
+						<g class="gPlay">			
+						
+							<path fill="" 	d="M22,19.3c0-1.9,1.3-2.6,2.9-1.5L50.8,33c1.6,1.1,1.6,2.9,0,3.9L24.9,52.2c-1.6,1.1-2.9,0.4-2.9-1.5L22,19.3z"/>
+						</g>
+						<g class="gPause">
+							<path d="M46.9,24.7c0,0,0.4-3.4-2-3.3c-2.4,0.1-6.8-1.1-6.9,1.9c-0.1,3,0,19.3-0.1,21.6c-0.1,2.3,0.1,3.9,3,3.6
+								c3-0.4,6.4,2.5,6-4.7C46.7,37.6,46.9,24.7,46.9,24.7z"/>
+							<path d="M33,24.7c0,0,0.4-3.4-2-3.3c-2.4,0.1-6.8-1.1-6.9,1.9c-0.1,3,0,19.3-0.1,21.6c-0.1,2.3,0.1,3.9,3,3.6c3-0.4,6.4,2.5,6-4.7
+								C32.8,37.6,33,24.7,33,24.7z"/>
+						</g>
+					</svg>
+				</div>
+				
+				<div class="playBtnWrapper stopBtn">
+					<svg width="60px" height="60px" viewBox="0 0 60 60" >
+						<defs>
+								<linearGradient id="playCircle" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+									<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+									<stop  offset="1" style="stop-color:#B1A6A3"/>
+								</linearGradient>
+								<linearGradient id="playStroke" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+									<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+									<stop  offset="1" style="stop-color:#B1A6A3"/>
+								</linearGradient>
+								<linearGradient id="playCircleP" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+									<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+									<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+									<stop  offset="1" style="stop-color:#15B7FB"/>
+								</linearGradient>
+								<linearGradient id="playStrokeP" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+									<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+									<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+									<stop  offset="1" style="stop-color:#15B7FB"/>
+								</linearGradient>
+							</defs>
+						<g class="gStopCircle">
+							<path d="M58.9,30c0,15.9-12.9,28.9-28.9,28.9C14.1,58.9,1.1,45.9,1.1,30C1.1,14.1,14.1,1.1,30,1.1
+								C45.9,1.1,58.9,14.1,58.9,30z"/>
+							<path d="M30,60C13.5,60,0,46.5,0,30C0,13.5,13.5,0,30,0c16.5,0,30,13.5,30,30C60,46.5,46.5,60,30,60z M30,2.3
+								C14.7,2.3,2.3,14.7,2.3,30c0,15.3,12.4,27.7,27.7,27.7c15.3,0,27.7-12.4,27.7-27.7C57.7,14.7,45.3,2.3,30,2.3z"/>
+						</g>
+						
+						<path d="M41.3,39.7c0,0.7-0.6,1.3-1.3,1.3H20.6c-0.7,0-1.3-0.6-1.3-1.3V20.3c0-0.7,0.6-1.3,1.3-1.3H40
+							c0.7,0,1.3,0.6,1.3,1.3V39.7z"/>
+					</svg>
+				</div>
+				
+				<div class="soundBarWrapper">
+					<div class="soundTimer">00:00</div>
+					<div class="soundBar">
+						<div class="barRed"></div>
+						<div class="barRedW"></div>
+						<audio><source src="" type="audio/mpeg"></audio>					
+					</div>
+				</div>
+				
+			</div>
+			
+		</div>
+<div class="videoWrapper">
+		<div class="videoContainer">
+			<video>
+			  <source type="video/mp4">		  
+			</video>
+			
+			
+		</div>
+		<div class="subs"><div class="subsSpan"></div></div>
+		<div class="extraInfoVideo">
+			<div class="extraInfoCenterVideo">
+				<div class="playBtnWrapper videoPlayBtn videoPause">
+						<svg width="70px" height="70px" viewBox="0 0 70 70">
+							<defs>
+								<linearGradient id="playCircleV" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+									<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+									<stop  offset="1" style="stop-color:#B1A6A3"/>
+								</linearGradient>
+								<linearGradient id="playStrokeV" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+									<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+									<stop  offset="1" style="stop-color:#B1A6A3"/>
+								</linearGradient>
+								<linearGradient id="playCircleVP" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+									<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+									<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+									<stop  offset="1" style="stop-color:#15B7FB"/>
+								</linearGradient>
+								<linearGradient id="playStrokeVP" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+									<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+									<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+									<stop  offset="1" style="stop-color:#15B7FB"/>
+								</linearGradient>
+							</defs>
+							<g class="gPlayCircle">
+							<path d="M68.7,35c0,18.6-15.1,33.7-33.7,33.7C16.4,68.7,1.3,53.6,1.3,35C1.3,16.4,16.4,1.3,35,1.3
+							C53.6,1.3,68.7,16.4,68.7,35z"/>
+							<path d="M35,70C15.7,70,0,54.3,0,35C0,15.7,15.7,0,35,0c19.3,0,35,15.7,35,35C70,54.3,54.3,70,35,70z M35,2.7
+							C17.2,2.7,2.7,17.2,2.7,35c0,17.8,14.5,32.3,32.3,32.3c17.8,0,32.3-14.5,32.3-32.3C67.3,17.2,52.8,2.7,35,2.7z"/>
+						</g>
+						<g class="gPlay">			
+						
+							<path fill="" 	d="M22,19.3c0-1.9,1.3-2.6,2.9-1.5L50.8,33c1.6,1.1,1.6,2.9,0,3.9L24.9,52.2c-1.6,1.1-2.9,0.4-2.9-1.5L22,19.3z"/>
+						</g>
+						<g class="gPause">
+							<path d="M46.9,24.7c0,0,0.4-3.4-2-3.3c-2.4,0.1-6.8-1.1-6.9,1.9c-0.1,3,0,19.3-0.1,21.6c-0.1,2.3,0.1,3.9,3,3.6
+								c3-0.4,6.4,2.5,6-4.7C46.7,37.6,46.9,24.7,46.9,24.7z"/>
+							<path d="M33,24.7c0,0,0.4-3.4-2-3.3c-2.4,0.1-6.8-1.1-6.9,1.9c-0.1,3,0,19.3-0.1,21.6c-0.1,2.3,0.1,3.9,3,3.6c3-0.4,6.4,2.5,6-4.7
+								C32.8,37.6,33,24.7,33,24.7z"/>
+						</g>
+						</svg>
+					</div>
+					<div class="playBtnWrapper videostopBtn">
+						<svg width="60px" height="60px" viewBox="0 0 60 60" >
+							<defs>
+								<linearGradient id="playCircle" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+									<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+									<stop  offset="1" style="stop-color:#B1A6A3"/>
+								</linearGradient>
+								<linearGradient id="playStroke" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.3053" style="stop-color:#CFD2D1"/>
+									<stop  offset="0.8864" style="stop-color:#B6AEAB"/>
+									<stop  offset="1" style="stop-color:#B1A6A3"/>
+								</linearGradient>
+								<linearGradient id="playCircleP" gradientUnits="userSpaceOnUse" x1="54.1074" y1="64.5625" x2="16.1447" y2="5.8279">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+									<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+									<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+									<stop  offset="1" style="stop-color:#15B7FB"/>
+								</linearGradient>
+								<linearGradient id="playStrokeP" gradientUnits="userSpaceOnUse" x1="20.6182" y1="18.5337" x2="57.5609" y2="60.8305">
+									<stop  offset="0" style="stop-color:#D9E0E0"/>
+									<stop  offset="0.1162" style="stop-color:#CADDE2"/>
+									<stop  offset="0.3385" style="stop-color:#A4D5E7"/>
+									<stop  offset="0.6439" style="stop-color:#66C8F0"/>
+									<stop  offset="1" style="stop-color:#15B7FB"/>
+								</linearGradient>
+							</defs>
+							<g class="gStopCircle">
+								<path d="M58.9,30c0,15.9-12.9,28.9-28.9,28.9C14.1,58.9,1.1,45.9,1.1,30C1.1,14.1,14.1,1.1,30,1.1
+									C45.9,1.1,58.9,14.1,58.9,30z"/>
+								<path d="M30,60C13.5,60,0,46.5,0,30C0,13.5,13.5,0,30,0c16.5,0,30,13.5,30,30C60,46.5,46.5,60,30,60z M30,2.3
+									C14.7,2.3,2.3,14.7,2.3,30c0,15.3,12.4,27.7,27.7,27.7c15.3,0,27.7-12.4,27.7-27.7C57.7,14.7,45.3,2.3,30,2.3z"/>
+							</g>
+							
+							<path d="M41.3,39.7c0,0.7-0.6,1.3-1.3,1.3H20.6c-0.7,0-1.3-0.6-1.3-1.3V20.3c0-0.7,0.6-1.3,1.3-1.3H40
+								c0.7,0,1.3,0.6,1.3,1.3V39.7z"/>
+						</svg>
+					</div>
+					<div class="videoBarWrapper">
+						<div class="videoTimer">00:00</div>
+						<div class="videoBar">				
+							<div class="videobarRed"></div>
+							<div class="videobarRedW"></div>
+						</div>
+					</div>
+					
+					<div class="subsOn">
+						<svg width="70px" height="70px" viewBox="0 0 70 70">
+							<g class="gSubCircle">
+								<path d="M68.7,35c0,18.6-15.1,33.7-33.7,33.7C16.4,68.7,1.3,53.6,1.3,35C1.3,16.4,16.4,1.3,35,1.3
+											C53.6,1.3,68.7,16.4,68.7,35z"/>
+
+								<path d="M35,70C15.7,70,0,54.3,0,35C0,15.7,15.7,0,35,0c19.3,0,35,15.7,35,35C70,54.3,54.3,70,35,70z M35,2.7
+											C17.2,2.7,2.7,17.2,2.7,35c0,17.8,14.5,32.3,32.3,32.3c17.8,0,32.3-14.5,32.3-32.3C67.3,17.2,52.8,2.7,35,2.7z"/>
+							</g>
+							<path fill="stroke:#000000;stroke-miterlimit:10;" d="M25.5,48.7c-0.3,0.9-0.9,1.5-1.9,1.5c-1,0-1.9-0.6-1.9-1.7c0-0.5,0.4-1.6,0.5-2l9.9-26.5
+										c0.5-1.4,1.3-2.4,2.8-2.4s2.3,1,2.8,2.4l9.9,26.5c0.1,0.4,0.5,1.4,0.5,2c0,1-0.9,1.7-1.9,1.7c-1.1,0-1.6-0.6-1.9-1.5L42.4,43
+										H27.6L25.5,48.7z M35,22.2L35,22.2l-6.3,17.3h12.4L35,22.2z"/>
+										
+							<path class="subsX" fill="#FF0000" d="M0,35c0,8.3,2.9,15.9,7.8,21.9c1.6,2,3.4,3.7,5.3,5.3l0,0c6,4.8,13.6,7.8,21.9,7.8c19.3,0,35-15.7,35-35
+								c0-8.3-2.9-15.9-7.8-21.9c-1.6-1.9-3.4-3.7-5.3-5.3C50.9,2.9,43.3,0,35,0C15.7,0,0,15.7,0,35z M18.4,56.9l38.5-38.5
+								c3.5,4.6,5.6,10.4,5.6,16.6c0,15.2-12.3,27.5-27.5,27.5C28.8,62.5,23,60.4,18.4,56.9z M7.5,35C7.5,19.8,19.8,7.5,35,7.5
+								c6.2,0,12,2.1,16.6,5.6L13.1,51.6C9.6,47,7.5,41.2,7.5,35z"/>
+						</svg>
+					</div>
+					
+					<div class="clVideo">
+						<svg width="70px" height="70px" viewBox="0 0 70 70" class="closeVideo">
+							<g class="gCloseCircle">
+								<path class="st0" d="M68.7,35c0,18.6-15.1,33.7-33.7,33.7C16.4,68.7,1.3,53.6,1.3,35C1.3,16.4,16.4,1.3,35,1.3
+										C53.6,1.3,68.7,16.4,68.7,35z"/>
+								<path class="st1" d="M35,70C15.7,70,0,54.3,0,35C0,15.7,15.7,0,35,0c19.3,0,35,15.7,35,35C70,54.3,54.3,70,35,70z M35,2.7
+										C17.2,2.7,2.7,17.2,2.7,35c0,17.8,14.5,32.3,32.3,32.3c17.8,0,32.3-14.5,32.3-32.3C67.3,17.2,52.8,2.7,35,2.7z"/>
+							</g>
+								<path d="M38.9,35l10.9-10.9c1-1,1-2.6,0-3.5c-0.5-0.5-1.1-0.7-1.8-0.7c-0.6,0-1.3,0.2-1.8,0.7L35,31.9L23.6,20.5c-1-1-2.6-1-3.5,0
+								c-1,1-1,2.6,0,3.5L31.1,35L20.1,45.9c-1,1-1,2.6,0,3.5c0.5,0.5,1.1,0.7,1.8,0.7c0.6,0,1.3-0.2,1.8-0.7L35,38.1l11.4,11.4
+								c1,1,2.6,1,3.5,0c1-1,1-2.6,0-3.5L38.9,35z"/>
+						</svg>
+					
+					</div>
+				</div>
+			</div>
+			
+	</div>
+	
+	<div class="toolsWrapper">
+			<div class="toolBox">
+					<div class="horizontalSVG">
+						<svg width="38px" height="38px" viewBox="0 0 38 38" class="pen toolActive" data-tool="pencil">
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							<path class="toolCircleReverse" fill="white" d="M16.79,30.924H8.413v-8.375l14.229-14.23c1.124-1.12,3.086-1.12,4.209,0l4.168,4.169
+								c1.16,1.16,1.16,3.048,0,4.208L16.79,30.924z M9.741,29.597h5.17l-5.17-5.171V29.597z M10.018,22.824l6.496,6.494l11.124-11.124
+								L26.345,16.9l-9.138,9.138l-0.94-0.94l9.139-9.137l-2.027-2.027l-9.141,9.139l-0.939-0.94l9.14-9.138l-1.296-1.295L10.018,22.824z
+								 M22.081,10.76l6.496,6.495l1.502-1.499c0.642-0.641,0.642-1.688,0-2.329L25.91,9.258c-0.62-0.619-1.709-0.619-2.327,0L22.081,10.76
+								z"/>
+						</svg>
+						
+						<svg width="38px" height="38px" viewBox="0 0 38 38" class="highlighter"  data-tool="highlighter" >
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>						
+								
+							<g class="toolCircleReverse" fill="white">
+								<rect x="5.5" y="26.5" width="6" height="2"/>
+								<path d="M32.51,11.86l-3.696-3.385c-0.896-0.822-2.376-0.748-3.269,0.115L14.683,18.673
+									c-0.46,0.443-0.708,1.033-0.698,1.66c0.004,0.324,0.078,0.635,0.212,0.922l-1.747,4.137l0.995,0.939l-1.741,1.762l2.725,1.023
+									l1.004-0.908l0.979,0.924l4.047-1.929c0.396,0.3,0.871,0.473,1.365,0.473c0.682,0,1.322-0.309,1.768-0.86l9.08-11.674
+									C33.497,14.119,33.428,12.71,32.51,11.86z M16.701,27.276l-2.404-2.273l1.007-2.385c1.943,1.851,3.073,2.918,3.743,3.539
+									L16.701,27.276z M31.455,14.179l-9.079,11.674c-0.142,0.176-0.338,0.273-0.554,0.273c-0.049,0-0.11-0.014-0.174-0.029
+									l-0.199-0.098c-0.039-0.024-0.076-0.033-0.115-0.069l-5.562-5.098c-0.151-0.14-0.237-0.324-0.239-0.52
+									c0-0.194,0.077-0.381,0.213-0.515L26.611,9.714c0.189-0.183,0.432-0.289,0.666-0.289c0.186,0,0.351,0.065,0.488,0.192l3.694,3.385
+									C31.816,13.33,31.732,13.837,31.455,14.179z"/>
+								<path d="M26.953,10.512l-9.778,9.098c-0.206,0.191-0.218,0.513-0.026,0.718c0.074,0.077,0.164,0.13,0.262,0.15
+									c0.158,0.035,0.329-0.004,0.458-0.123l9.774-9.1c0.207-0.19,0.217-0.512,0.026-0.717C27.477,10.333,27.156,10.321,26.953,10.512z"
+									/>
+							</g>
+						</svg>
+					
+						<svg width="130px" height="38px" viewBox="0 0 130 38" class="border" >
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<path class="toolCircleReverse" fill="white" d="M12.443,25.464c3.537,3.539,9.302,3.543,12.84,0c1.873-1.873,2.57-3.713,2.57-6.772v-8.637h-8.638
+								c-3.067,0-4.902,0.696-6.772,2.57c-1.715,1.714-2.66,3.992-2.66,6.42C9.783,21.47,10.728,23.749,12.443,25.464z M13.58,13.779
+								c1.537-1.54,3.045-2.112,5.563-2.112h7.097v7.094c0,2.517-0.572,4.024-2.109,5.566c-2.906,2.91-7.643,2.906-10.551,0
+								c-1.408-1.409-2.185-3.283-2.185-5.274C11.395,17.059,12.171,15.187,13.58,13.779z"/>
+							<g class="toolExpand">
+								<path fill="#9F9F9F" d="M129.197,13.737c-2.322-8.104-9.83-13.766-18.254-13.766C110.675-0.028,34.888,0,34.888,0
+								c3.812,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681C39.351,33.575,37.308,36,34.9,38
+								c0,0,75.708-0.026,75.827-0.026c1.764,0,3.627-0.25,5.341-0.738c4.877-1.397,8.967-4.61,11.429-9.047
+								C129.955,23.749,130.589,18.62,129.197,13.737z"/>
+								
+								<g data-stroke="2">	
+									<path data-stroke="3" fill="#231F20" d="M53.875,28.37L53.875,28.37c-1.362-0.001-2.642-0.529-3.602-1.49c-0.962-0.962-1.491-2.24-1.491-3.6
+										s0.529-2.638,1.491-3.6c1.051-1.053,2.078-1.444,3.789-1.444h4.856v4.855c0,1.688-0.405,2.75-1.444,3.788
+										C56.516,27.841,55.238,28.37,53.875,28.37z M54.023,19.596c-1.282,0-2.012,0.276-2.789,1.054c-0.704,0.703-1.092,1.64-1.092,2.636
+										c0,0.995,0.388,1.931,1.092,2.636c0.704,0.702,1.641,1.09,2.639,1.09c0.997,0,1.933-0.388,2.635-1.09
+										c0.775-0.778,1.051-1.509,1.051-2.792v-3.533H54.023z" />
+									<circle  cx="56" cy="21" r="11" fill="transparent"/>
+								</g>
+								<g data-stroke="5" >
+								<path fill="#231F20" d="M75.887,28.27C75.886,28.27,75.886,28.27,75.887,28.27c-1.874,0-3.633-0.728-4.954-2.048
+									c-1.322-1.323-2.051-3.081-2.051-4.951c0-1.87,0.729-3.627,2.051-4.95c1.445-1.447,2.859-1.984,5.219-1.984h6.67v6.667
+									c0,2.357-0.538,3.771-1.985,5.218C79.517,27.542,77.759,28.27,75.887,28.27z M76.097,15.852c-1.855,0-2.965,0.42-4.093,1.551
+									c-1.035,1.035-1.604,2.411-1.604,3.875c0,1.462,0.569,2.838,1.604,3.874c1.034,1.033,2.411,1.603,3.878,1.603
+									c1.466,0,2.841-0.569,3.872-1.603c1.129-1.132,1.548-2.241,1.548-4.095v-5.205H76.097z"/>
+									<circle  cx="78" cy="21" r="11" fill="transparent"/>
+								</g>
+							
+								<g data-stroke="10" >
+									<path fill="#231F20" d="M96.156,25.086c4.043,4.042,10.625,4.047,14.666,0c2.141-2.139,2.938-4.24,2.938-7.735V7.486h-9.866
+									c-3.504,0-5.6,0.795-7.738,2.937c-1.957,1.958-3.037,4.56-3.037,7.331S94.199,23.128,96.156,25.086z M97.455,11.74
+									c1.756-1.759,3.48-2.414,6.355-2.414h8.107v8.104c0,2.874-0.654,4.597-2.41,6.358c-3.32,3.324-8.729,3.318-12.053,0
+									c-1.607-1.61-2.494-3.749-2.494-6.024C94.96,15.485,95.847,13.348,97.455,11.74z"/>
+									<circle  cx="106" cy="19" r="14" fill="transparent"/>
+								</g>
+							</g>
+						</svg>
+					
+						<svg width="223.5px" height="38px" viewBox="0 0 223.5 38" class="color">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle" />						
+							<g class="toolCircleReverse">
+								
+									<path fill="#231F20" d="M32.442,18.426c0-3.626-1.641-6.867-4.219-9.029l-7.277,9.264H32.43
+									C32.43,18.582,32.442,18.505,32.442,18.426z"/>
+									<path fill="#9F9F9F" d="M31.93,18.91H21.446c-0.23,0-0.408-0.094-0.487-0.256c-0.079-0.163-0.043-0.36,0.1-0.542l6.66-8.477
+									c0.256-0.328,0.697-0.275,1.01,0.001c1.382,1.224,3.964,5.119,3.964,8.789v0.079C32.667,18.882,32.102,18.91,31.93,18.91z
+									M21.459,18.41H31.93c0.114,0,0.204-0.014,0.262-0.028c-0.031-3.495-2.368-7.134-3.858-8.438c-0.082-0.071-0.154-0.086-0.223,0
+									L21.459,18.41z"/>	
+									<path fill="#0000FF" d="M19.959,6.083c-0.832,0-1.645,0.089-2.428,0.253l2.434,11.488l0.023,0.018l7.396-9.122
+									C25.358,7.073,22.776,6.083,19.959,6.083z"/>
+									<path fill="#FF0000" d="M8.127,12.842l10.469,5.302l0.027-0.006l-2.47-11.484C12.639,7.405,9.713,9.725,8.127,12.842z"/>
+									<path fill="#FFFF00" d="M6.481,19.257c0,1.711,0.373,3.332,1.027,4.8l10.715-4.792l0.012-0.026L7.766,13.925
+									C6.95,15.528,6.481,17.336,6.481,19.257z"/>
+									<path fill="#FFFFFF" d="M8.217,25.115c1.459,3.193,4.301,5.615,7.762,6.512l2.932-11.359l-0.014-0.026L8.217,25.115z"/>
+									<path fill="#00E600" d="M17.239,31.736c0.848,0.195,1.729,0.308,2.637,0.308c2.738,0,5.252-0.942,7.254-2.508l-7.234-9.237
+									l-0.029-0.006L17.239,31.736z"/>
+									<path fill="#A000FF" d="M20.807,19.686l-0.02,0.02l7.232,9.247c2.703-2.117,4.455-5.384,4.521-9.066L20.807,19.686z"/>
+								
+								
+							</g>
+							
+							<g class="toolExpand">
+								<path  fill="#9F9F9F" d="M222.697,13.786c-2.322-8.104-9.83-13.766-18.254-13.766c-0.263,0-0.525,0.017-0.788,0.028H34.912
+									c3.81,3,6.724,7.174,8.134,12.102c1.797,6.291,1.045,12.961-2.123,18.681c-1.549,2.793-3.591,5.217-6,7.217h169.149v-0.041
+									c0.119,0.002,0.237,0.015,0.357,0.015c1.764,0,3.527-0.25,5.242-0.736c4.875-1.399,8.916-4.611,11.375-9.047
+									C223.506,23.798,224.09,18.669,222.697,13.786z"/>
+								<path data-color="#000000" d="M58.729,27.837c-5.018,0-9.084-4.067-9.084-9.084c0-5.018,4.066-9.087,9.084-9.087c5.02,0,9.086,4.069,9.086,9.087
+									C67.814,23.77,63.748,27.837,58.729,27.837z"/>
+								<path data-color="#0000FF" fill="#0000FF" d="M83.354,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087s9.084,4.069,9.084,9.087
+									C92.438,23.77,88.371,27.837,83.354,27.837z"/>
+								<path data-color="#FF0000" fill="#FF0000" d="M107.977,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087
+									c5.02,0,9.083,4.069,9.083,9.087C117.061,23.77,112.996,27.837,107.977,27.837z"/>
+								<path data-color="#FFFF00" fill="#FFFF00" d="M132.6,27.837c-5.018,0-9.084-4.067-9.084-9.084c0-5.018,4.066-9.087,9.084-9.087
+									c5.021,0,9.086,4.069,9.086,9.087C141.686,23.77,137.619,27.837,132.6,27.837z"/>
+								<path data-color="#FFFFFF" fill="#FFFFFF" d="M157.225,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087
+									c5.019,0,9.084,4.069,9.084,9.087C166.309,23.77,162.242,27.837,157.225,27.837z"/>
+								<path data-color="#00E600" fill="#00E600" d="M181.848,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087
+									c5.019,0,9.084,4.069,9.084,9.087C190.932,23.77,186.865,27.837,181.848,27.837z"/>
+								<path data-color="#A000FF" fill="#A000FF" d="M206.471,27.837c-5.018,0-9.084-4.067-9.084-9.084c0-5.018,4.066-9.087,9.084-9.087
+									c5.021,0,9.086,4.069,9.086,9.087C215.557,23.77,211.49,27.837,206.471,27.837z"/>
+							</g>
+						</svg>
+						
+						<svg width="38px" height="38px" viewBox="0 0 38 38" class="text" data-tool="text">
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							<g class="toolCircleReverse" fill="white">
+								<path d="M8.348,9.761v11.583l2,1.832V23.17l4.739,4.592h-0.007l2.037,2h11.23v-20H8.348z M12.459,22.861l2.8-0.045
+									l0.046,2.797L12.459,22.861z M26.348,27.762H17.12l-0.014-6.541l-6.758,0.025v-9.485h16V27.762z"/>
+								<rect x="12.261" y="13.84" width="12" height="1.846"/>
+								<rect x="12.261" y="17.414" width="12" height="1.846"/>
+								<rect x="19.081" y="21.295" width="5.181" height="1.846"/>
+							</g>
+						</svg>
+						
+					
+						<svg width="150px" height="38px" viewBox="0 0 150 38" class="square">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<path  class="toolCircleReverse" fill="white" d="M10.057,9.247v19.25h19.246V9.247H10.057z M27.371,26.561H11.988V11.179h15.382V26.561z"/>
+							
+							<g class="toolExpand">
+							
+								<path fill="#9F9F9F" d="M149.197,13.737c-2.322-8.104-9.83-13.766-18.254-13.766C130.675-0.028,34.888,0,34.888,0
+								c3.812,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681C39.351,33.575,37.308,36,34.9,38
+								c0,0,95.708-0.026,95.827-0.026c1.764,0,3.627-0.25,5.341-0.738c4.877-1.397,8.967-4.61,11.429-9.047
+								C149.955,23.749,150.589,18.62,149.197,13.737z"/>
+								<g data-tool="rectangle" data-rectangle="stroke">
+									<path  d="M53.115,9.797v18.905h18.904V9.797H53.115z M70.119,26.803H55.013V11.695h15.105V26.803z"/>
+									<circle  cx="63" cy="19" r="13" fill="transparent"/>
+								</g>
+								
+								<g data-tool="rectangle" data-rectangle="fill">
+									<polygon points="82.167,14.583 84.75,12 82.814,12 82.167,12.647 	"/>
+									<polygon points="82.167,18.565 88.733,12 86.796,12 82.167,16.63 	"/>
+									<polygon points="82.167,22.547 92.712,12 90.777,12 82.167,20.611 	"/>
+									<polygon points="82.167,26.525 96.693,12 94.756,12 82.167,24.59 	"/>
+									<polygon points="85.671,27 97.167,15.503 97.167,13.571 83.739,27 	"/>
+									<polygon points="89.652,27 97.167,19.487 97.167,17.551 87.717,27 	"/>
+									<polygon points="93.63,27 97.167,23.464 97.167,21.531 91.698,27 	"/>
+									<polygon points="97.167,27 97.167,25.51 95.676,27 	"/>
+									<circle  cx="90" cy="19" r="13" fill="transparent"/>								
+								</g>
+								<g data-tool="rectangle" data-rectangle="inverse">
+									<polygon points="109.629,8.25 108.181,8.25 108.181,9.698 	"/>
+									<polygon points="108.259,13.926 113.61,8.25 111.675,8.25 108.259,11.991 	"/>
+									<polygon points="108.259,17.904 117.589,8.25 115.654,8.25 108.259,15.969 	"/>
+									<polygon points="108.259,21.887 121.57,8.25 119.636,8.25 108.259,19.952 	"/>
+									<polygon points="108.259,25.865 125.55,8.25 123.614,8.25 108.259,23.93 	"/>
+									<polygon points="108.259,29.846 129.531,8.25 127.593,8.25 108.259,27.911 	"/>
+									<polygon points="111.772,30.25 130.259,12.091 130.259,10.158 109.84,30.25 	"/>
+									<polygon points="115.755,30.25 130.259,16.077 130.259,14.139 113.819,30.25 	"/>
+									<polygon points="119.736,30.25 130.259,20.053 130.259,18.119 117.8,30.25 	"/>
+									<polygon points="123.714,30.25 130.259,24.034 130.259,22.098 121.779,30.25 	"/>
+									<polygon points="127.695,30.25 130.259,28.014 130.259,26.08 125.76,30.25 	"/>
+									<path fill="#FFFFFF" d="M126.603,27.051H111.49V11.944h15.113V27.051z"/>
+									<circle  cx="107" cy="19" r="13" fill="transparent"/>
+								</g>
+							
+						</svg>
+					
+						<svg width="150px" height="38px" viewBox="0 0 150 38" class="circle">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<path class="toolCircleReverse" fill="white" d="M19.167,6.788c-6.746,0-12.212,5.467-12.212,12.213c0,6.742,5.466,12.211,12.212,12.211
+								c6.744,0,12.21-5.469,12.21-12.211C31.377,12.255,25.911,6.788,19.167,6.788z M19.167,29.298c-5.689,0-10.3-4.609-10.3-10.297
+								c0-5.688,4.611-10.301,10.3-10.301c5.687,0,10.298,4.612,10.298,10.301C29.465,24.688,24.854,29.298,19.167,29.298z"/>
+							<g class="toolExpand">
+								<path fill="#9F9F9F" d="M149.197,13.737c-2.322-8.104-9.83-13.766-18.254-13.766C130.675-0.028,34.888,0,34.888,0
+								c3.812,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681C39.351,33.575,37.308,36,34.9,38
+								c0,0,95.708-0.026,95.827-0.026c1.764,0,3.627-0.25,5.341-0.738c4.877-1.397,8.967-4.61,11.429-9.047
+								C149.955,23.749,150.589,18.62,149.197,13.737z"/>
+								<g data-tool="ellipse" data-rectangle="fill">
+									<g>
+										<path d="M91.361,10.972c-2.72,0.767-4.857,2.905-5.625,5.625L91.361,10.972z"/>
+									</g>
+									<path d="M94.01,10.688c-0.005,0-8.572,7.917-8.572,7.917c0,0.006,0,0.011,0,0.017c0,0.551,0.021,1.142,0.125,1.662l9.794-9.415
+										C94.835,10.765,94.562,10.688,94.01,10.688z"/>
+									<path d="M86.625,23.055L97.818,11.86c-0.377-0.23-0.771-0.434-1.184-0.602L86.023,21.872C86.19,22.285,86.394,22.679,86.625,23.055
+										z"/>
+									<g>
+										<path d="M98.91,12.657l-11.49,11.489c0.276,0.318,0.574,0.616,0.896,0.889l11.483-11.482C99.527,13.23,99.228,12.933,98.91,12.657
+											z"/>
+									</g>
+									<path d="M90.621,26.402l10.546-10.547c-0.163-0.417-0.359-0.816-0.586-1.197L89.422,25.816
+										C89.803,26.043,90.203,26.24,90.621,26.402z"/>
+									<g>
+										<path d="M101.728,18.812c0-0.508-0.053-1.003-0.142-1.485l-9.496,9.495c0.482,0.089,0.977,0.142,1.483,0.142
+											c0.058,0,0.113-0.008,0.17-0.009l7.976-7.976C101.721,18.922,101.728,18.868,101.728,18.812z"/>
+									</g>
+									<path d="M101.366,21.219L95.985,26.6C98.55,25.807,100.574,23.783,101.366,21.219z"/>
+									<circle  cx="92" cy="19" r="13" fill="transparent"/>
+								</g>
+								<g data-tool="ellipse" data-rectangle="inverse">
+									<polygon points="111.167,20.917 124.594,7 122.649,7 111.167,18.972 	"/>
+									<polygon points="111.167,24.912 128.59,7 126.648,7 111.167,22.969 	"/>
+									<polygon points="111.167,28.91 132.587,7 130.644,7 111.167,26.967 	"/>
+									<polygon points="114.754,29 133.167,11.081 133.167,9.138 112.815,29 	"/>
+									<polygon points="118.751,29 133.167,15.08 133.167,13.137 116.809,29 	"/>
+									<polygon points="122.75,29 133.167,19.076 133.167,17.132 120.807,29 	"/>
+									<polygon points="126.747,29 133.167,23.074 133.167,21.132 124.804,29 	"/>
+									<polygon points="130.746,29 133.167,27.071 133.167,25.129 128.803,29 	"/>
+									<polygon points="112.601,7.468 111.146,7.468 111.146,8.923 	"/>
+									<polygon points="111.167,12.921 116.598,7 114.655,7 111.167,10.978 	"/>
+									<polygon points="111.167,16.917 120.595,7 118.652,7 111.167,14.974 	"/>
+									<path fill="#FFFFFF" d="M121.9,27.402c-4.902,0-8.875-3.971-8.875-8.872c0-4.899,3.973-8.872,8.875-8.872
+										c4.9,0,8.873,3.973,8.873,8.872C130.773,23.432,126.8,27.402,121.9,27.402z"/>
+									<circle  cx="122" cy="19" r="14" fill="transparent"/>	
+								</g>
+								<g data-tool="ellipse" data-rectangle="stroke">
+									<path  d="M63.584,6.812c-6.707,0-12.145,5.438-12.145,12.147c0,6.707,5.438,12.146,12.145,12.146c6.709,0,12.146-5.439,12.146-12.146
+										C75.731,12.25,70.293,6.812,63.584,6.812z M63.584,29.203c-5.658,0-10.244-4.586-10.244-10.244c0-5.657,4.586-10.245,10.244-10.245
+										s10.244,4.588,10.244,10.245C73.829,24.617,69.243,29.203,63.584,29.203z"/>
+									<circle  cx="63" cy="19" r="13" fill="transparent"/>
+								</g>
+							</g>
+						</svg>
+						
+						
+						<svg width="146.167px" height="38px" viewBox="0 0 146.167 38" class="erase">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<g fill="white" class="toolCircleReverse">
+								<path d="M30.743,17.438c0.854-0.852,1.324-1.989,1.324-3.2c0-1.217-0.471-2.353-1.324-3.205l-4.166-4.167
+									c-1.705-1.704-4.701-1.704-6.404,0l-9.969,9.964c-1.763,1.768-1.763,4.641,0.003,6.409l4.168,4.166
+									c0.853,0.854,1.991,1.32,3.202,1.32c0.014,0,0.027-0.004,0.041-0.004h13.76v-1.373H20.839L30.743,17.438z M21.144,7.837
+									c0.59-0.593,1.383-0.918,2.229-0.918c0.847,0,1.641,0.325,2.232,0.918l4.168,4.168c0.594,0.594,0.918,1.386,0.918,2.232
+									c0,0.843-0.324,1.635-0.918,2.229l-4.495,4.496l-8.631-8.628L21.144,7.837z M15.349,26.432l-4.17-4.166
+									c-1.229-1.23-1.23-3.233,0-4.465l4.496-4.495l8.631,8.63l-4.496,4.496C18.621,27.617,16.532,27.617,15.349,26.432z"/>
+								<circle cx="12.478" cy="28.036" r="0.687"/>
+								<path d="M8.909,26.768c-0.447,0.447-0.447,1.174,0,1.619c0.443,0.447,1.172,0.447,1.617,0
+									c0.449-0.445,0.449-1.172,0-1.619C10.083,26.318,9.353,26.318,8.909,26.768z"/>
+							</g>
+							<g class="toolExpand">
+								<path fill="#9F9F9F" d="M145.203,13.766C142.881,5.662,135.373,0,126.949,0c-0.268,0-0.534,0.017-0.802,0.028H34.894
+									c3.811,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681c-1.549,2.793-3.592,5.218-6,7.218h91.672v-0.041
+									c0.12,0.002,0.238,0.015,0.359,0.015c1.762,0,3.523-0.25,5.238-0.738c4.877-1.397,8.916-4.61,11.377-9.047
+									C146.012,23.777,146.596,18.648,145.203,13.766z"/>
+								<g data-eraser="true">
+									<path fill="#231F20" d="M60.467,28.783c-1.169,0-2.265-0.45-3.087-1.272l-4.016-4.017c-1.701-1.703-1.701-4.472-0.002-6.176
+										l9.605-9.602c1.642-1.643,4.528-1.643,6.173,0l4.016,4.016c0.82,0.822,1.275,1.917,1.275,3.088c0,1.168-0.455,2.265-1.275,3.085
+										l-9.601,9.605C62.729,28.333,61.636,28.783,60.467,28.783z M66.051,7.768c-0.814,0-1.578,0.314-2.146,0.886L54.3,18.256
+										c-1.186,1.187-1.184,3.116,0,4.302l4.018,4.017c1.143,1.142,3.158,1.142,4.3,0l9.601-9.605c0.572-0.572,0.887-1.335,0.887-2.148
+										c0-0.814-0.314-1.578-0.887-2.15l-4.016-4.017C67.631,8.082,66.867,7.768,66.051,7.768z"/>			
+									<rect x="56.718" y="16.949" transform="matrix(0.7071 0.7071 -0.7071 0.7071 30.9808 -39.5726)" fill="#231F20" width="13.085" height="1.326"/>
+									<circle fill-rule="evenodd" clip-rule="evenodd" fill="#231F20" cx="55.553" cy="28.12" r="0.662"/>
+									<path fill-rule="evenodd" clip-rule="evenodd" fill="#231F20" d="M53.673,26.896c-0.428-0.432-1.133-0.432-1.563,0
+										s-0.43,1.132,0,1.562c0.43,0.432,1.133,0.432,1.563,0C54.106,28.028,54.103,27.328,53.673,26.896z"/>
+									<rect x="60.492" y="27.457" fill="#231F20" width="13.276" height="1.322"/>
+									<circle  cx="64" cy="19" r="15" fill="transparent"/>	
+								</g>
+								<g data-clear="true">
+									<path fill="#231F20" d="M135.008,28.982h-17.969V12.694h17.969V28.982z M118.363,27.66h15.322V14.018h-15.322V27.66z"/>
+										<path fill="#231F20" d="M130.672,10.68h-9.293V7.622c0-1.126,0.916-2.041,2.041-2.041h5.205c1.129,0,2.047,0.915,2.047,2.041
+											V10.68z M122.703,9.357h6.639V7.622c0-0.396-0.318-0.718-0.717-0.718h-5.205c-0.396,0-0.717,0.322-0.717,0.718V9.357z"/>
+										<rect x="120.996" y="15.896" fill="#231F20" width="1.324" height="9.887"/>
+										<rect x="125.363" y="15.896" fill="#231F20" width="1.324" height="9.887"/>
+										<rect x="129.729" y="15.896" fill="#231F20" width="1.324" height="9.887"/>
+										<path fill="#231F20" d="M136.158,14.018h-20.27v-3.54c0-0.619,0.502-1.12,1.125-1.12h18.023c0.617,0,1.121,0.501,1.121,1.12
+											V14.018z M117.213,12.694h17.621V10.68h-17.621V12.694z"/>
+									<circle  cx="125" cy="18" r="15" fill="transparent"/>	
+								</g>
+								
+								<g class="highlighter" data-last="true">
+									<path fill="#231F20" d="M96.551,9.081l-0.004-3.09l-6.582,3.717l6.592,3.908l-0.004-2.958c3.928,0.711,6.908,4.142,6.908,8.273
+										c0,4.647-3.766,8.413-8.412,8.413c-2.846,0-5.359-1.408-6.881-3.568l-1.26,0.924c1.809,2.546,4.779,4.208,8.141,4.208
+										c5.508,0,9.975-4.468,9.975-9.977C105.023,13.933,101.345,9.807,96.551,9.081z"/>								
+									<circle  cx="96" cy="18" r="15" fill="transparent"/>
+								</g>
+							</g>
+						</svg>
+						
+						<svg width="130px" height="38px" viewBox="0 0 130 38" class="zoom" >
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/> 
+							
+							
+							<g fill="white" class="toolCircleReverse">
+								<path  d="M16.984,24.59c-2.395,0-4.649-0.934-6.344-2.627c-3.498-3.499-3.498-9.191,0-12.689
+									c1.694-1.694,3.949-2.628,6.344-2.628s4.648,0.934,6.344,2.628c3.498,3.498,3.498,9.19,0,12.689
+									C21.633,23.656,19.379,24.59,16.984,24.59z M16.984,7.994c-2.037,0-3.951,0.794-5.391,2.233c-2.973,2.974-2.973,7.81,0,10.783
+									c1.439,1.439,3.354,2.232,5.391,2.232s3.951-0.793,5.39-2.232c2.976-2.973,2.976-7.809,0-10.783
+									C20.936,8.788,19.021,7.994,16.984,7.994z"/>
+								<path d="M29.162,30.137c-0.63,0-1.219-0.242-1.66-0.684l-7.011-7.012l0.69-0.453
+									c0.426-0.285,0.83-0.613,1.192-0.979c0.368-0.365,0.696-0.77,0.979-1.195l0.455-0.692l7.011,7.012
+									c0.44,0.441,0.683,1.031,0.683,1.66c0,0.627-0.242,1.215-0.683,1.658C30.378,29.895,29.788,30.137,29.162,30.137z M22.585,22.629
+									l5.87,5.871c0.372,0.373,1.033,0.377,1.412,0c0.186-0.189,0.29-0.438,0.29-0.705s-0.104-0.518-0.29-0.705l-5.871-5.871
+									c-0.209,0.26-0.432,0.51-0.668,0.744C23.093,22.197,22.846,22.422,22.585,22.629z"/>
+							</g>
+							<g class="toolExpand">
+								<path fill="#9F9F9F" d="M162.529,13.766C160.207,5.663,152.699,0,144.275,0c-0.277,0-0.553,0.017-0.83,0.029H34.452
+								c3.813,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.96-2.123,18.679c-1.549,2.793-3.592,5.219-6,7.219h109.44v-0.042
+								c0.119,0.002,0.237,0.015,0.357,0.015c1.764,0,3.525-0.25,5.24-0.738c4.877-1.396,8.916-4.609,11.377-9.047
+								C163.338,23.777,163.922,18.649,162.529,13.766z"></path>
+								<g data-tool="zoom">
+										<path fill="#231F20" d="M76.621,26.084l-6.1-6.098c1.976-3.448,1.502-7.929-1.439-10.873c-1.705-1.705-3.973-2.643-6.383-2.643
+										c-2.412,0-4.68,0.938-6.387,2.645c-3.52,3.52-3.52,9.248,0,12.767c1.707,1.707,3.975,2.646,6.385,2.646
+										c1.603,0,3.138-0.423,4.491-1.203l6.095,6.096c0.441,0.445,1.039,0.689,1.67,0.689c0.629,0,1.225-0.244,1.668-0.689
+										s0.688-1.037,0.688-1.67C77.309,27.121,77.064,26.527,76.621,26.084z M57.271,20.922c-2.988-2.99-2.988-7.857,0-10.847
+										c1.449-1.451,3.379-2.248,5.428-2.248s3.973,0.797,5.422,2.246c2.994,2.992,2.994,7.861,0,10.849
+										c-0.317,0.317-0.66,0.598-1.019,0.851c-0.055,0.039-0.106,0.083-0.163,0.119c-1.246,0.833-2.709,1.28-4.243,1.28
+										C60.65,23.172,58.721,22.373,57.271,20.922z M75.66,28.461c-0.377,0.379-1.043,0.377-1.418,0l-5.908-5.906
+										c0.014-0.012,0.026-0.025,0.041-0.036c0.245-0.199,0.482-0.409,0.708-0.636c0.227-0.227,0.438-0.464,0.635-0.707
+										c0.012-0.015,0.025-0.026,0.037-0.041l5.906,5.908c0.189,0.188,0.293,0.439,0.293,0.709S75.85,28.273,75.66,28.461z"/>
+										<polygon fill="#231F20" points="66.813,14.821 63.377,14.821 63.377,11.385 62.02,11.385 62.02,14.821 58.584,14.821 
+										58.584,16.178 62.02,16.178 62.02,19.614 63.377,19.614 63.377,16.178 66.813,16.178 	"/>
+										<circle cx="66" cy="18" r="15" fill="transparent"></circle>
+								</g>
+								<g data-tool="doubleZoom">
+										<path fill="#231F20" d="M110.519,26.084l-6.1-6.098c1.976-3.448,1.502-7.929-1.439-10.873c-1.705-1.705-3.973-2.643-6.383-2.643
+										c-2.412,0-4.68,0.938-6.387,2.645c-3.52,3.52-3.52,9.248,0,12.767c1.707,1.707,3.975,2.646,6.385,2.646
+										c1.604,0,3.138-0.423,4.49-1.203l6.096,6.096c0.441,0.445,1.039,0.689,1.67,0.689c0.629,0,1.225-0.244,1.668-0.689
+										s0.688-1.037,0.688-1.67C111.206,27.121,110.962,26.527,110.519,26.084z M91.169,20.922c-2.988-2.99-2.988-7.857,0-10.847
+										c1.449-1.451,3.379-2.248,5.428-2.248s3.973,0.797,5.422,2.246c2.994,2.992,2.994,7.861,0,10.849
+										c-0.316,0.317-0.66,0.598-1.019,0.851c-0.055,0.039-0.106,0.083-0.162,0.119c-1.247,0.833-2.709,1.28-4.243,1.28
+										C94.548,23.172,92.618,22.373,91.169,20.922z M109.558,28.461c-0.377,0.379-1.043,0.377-1.418,0l-5.908-5.906
+										c0.015-0.012,0.026-0.025,0.041-0.036c0.244-0.199,0.481-0.409,0.707-0.636c0.227-0.227,0.438-0.464,0.636-0.707
+										c0.012-0.015,0.024-0.026,0.036-0.041l5.906,5.908c0.189,0.188,0.293,0.439,0.293,0.709S109.747,28.273,109.558,28.461z"/>
+										<path fill="#231F20" d="M101.88,17.457h-3.078l1.319-1.25c1.039-0.949,1.739-1.639,1.739-2.648c0-1.379-1.05-2.129-2.339-2.129
+										c-1.31,0-2.188,0.74-2.349,1.939l1.169,0.149c0.11-0.6,0.51-0.979,1.149-0.979c0.689,0,1.109,0.42,1.109,1.08
+										c0,0.589-0.449,1.079-1.259,1.858l-2.209,2.109v0.939h4.747V17.457z"/>
+										<polygon fill="#231F20" points="95.049,13.218 93.544,14.723 92.053,13.233 91.282,14.004 92.772,15.495 91.268,17 92.066,17.799 
+										93.572,16.293 95.07,17.792 95.841,17.021 94.343,15.523 95.848,14.018 	"/>
+										<circle cx="100" cy="18" r="15" fill="transparent"></circle>
+								</g>
+								<g  data-tool="unzoom">
+										<path fill="#231F20" d="M144.415,26.084l-6.1-6.098c1.976-3.448,1.502-7.929-1.439-10.873c-1.705-1.705-3.973-2.643-6.383-2.643
+										c-2.412,0-4.68,0.938-6.387,2.645c-3.52,3.52-3.52,9.248,0,12.767c1.707,1.707,3.975,2.646,6.385,2.646
+										c1.604,0,3.138-0.423,4.49-1.203l6.096,6.096c0.441,0.445,1.037,0.689,1.67,0.689c0.629,0,1.225-0.244,1.668-0.689
+										s0.688-1.037,0.688-1.67C145.103,27.121,144.858,26.527,144.415,26.084z M125.065,20.922c-2.988-2.99-2.988-7.857,0-10.847
+										c1.449-1.451,3.379-2.248,5.428-2.248s3.973,0.797,5.422,2.246c2.992,2.992,2.992,7.861,0,10.849
+										c-0.316,0.317-0.66,0.598-1.019,0.851c-0.055,0.039-0.106,0.083-0.162,0.119c-1.247,0.833-2.709,1.28-4.243,1.28
+										C128.444,23.172,126.515,22.373,125.065,20.922z M143.454,28.461c-0.377,0.379-1.043,0.377-1.418,0l-5.908-5.906
+										c0.015-0.012,0.026-0.025,0.041-0.036c0.244-0.199,0.481-0.409,0.707-0.636c0.227-0.227,0.438-0.464,0.636-0.707
+										c0.012-0.015,0.024-0.026,0.036-0.041l5.906,5.908c0.189,0.188,0.293,0.439,0.293,0.709S143.644,28.273,143.454,28.461z"/>
+										<rect x="126.378" y="14.821" fill="#231F20" width="8.229" height="1.357"/>
+										<circle cx="134" cy="18" r="15" fill="transparent"></circle>
+								</g>
+							
+						</svg>
+						
+						<svg width="38px" height="38px" viewBox="0 0 38 38"  data-hide="true">
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							<g class="toolCircleReverse" fill="white">
+								<rect x="14.706" y="14.643"  width="9.261" height="9.26"/>
+
+								<polygon  points="11.61,14.932 11.61,11.604 14.938,11.604 14.938,9.67 9.678,9.67 9.678,14.932 "/>
+								<polygon  points="23.662,11.604 26.992,11.604 26.992,14.932 28.924,14.932 28.924,9.67 23.662,9.67 "/>
+								<polygon  points="26.992,23.656 26.992,26.984 23.662,26.984 23.662,28.92 28.924,28.92 28.924,23.656 "/>
+								<polygon  points="14.938,26.984 11.61,26.984 11.61,23.656 9.678,23.656 9.678,28.92 14.938,28.92 "/>
+							</g>
+						</svg>
+					</div>
+					
+					
+					
+					
+				
+				</div>
+				<svg class="leftTool" x="0px" y="0px" width="55px" height="55px" viewBox="0 0 55 55" >
+							<path fill="#ffffff" d="M22.6,45.9l0.9,0.6l0.9,0.6c0.2,0.1,0.5,0.1,0.7,0l2.3-2c1.3,0.6,2.7,1,4.2,1.1l1,2.8     c0.1,0.2,0.3,0.4,0.6,0.4l1.1-0.1l1.1-0.1c0.2,0,0.5-0.2,0.5-0.5l0.5-3c1.4-0.4,2.7-1,3.9-1.8l2.6,1.5c0.2,0.1,0.5,0.1,0.7-0.1     l0.8-0.8l0.8-0.8c0.2-0.2,0.2-0.5,0.1-0.7l-1.5-2.6c0.8-1.2,1.4-2.5,1.8-3.9l3-0.5c0.2,0,0.4-0.3,0.5-0.5l0.1-1.1l0.1-1.1     c0-0.2-0.1-0.5-0.4-0.6l-2.8-1c-0.1-1.4-0.5-2.8-1.1-4.2l2-2.3c0.2-0.2,0.2-0.5,0-0.7L46,24.1l-0.6-0.9c-0.1-0.2-0.4-0.3-0.6-0.2     l-2.8,1.1c-1.1-1-2.3-1.9-3.5-2.5l0-3c0-0.2-0.2-0.5-0.4-0.5l-1-0.3l-1-0.3c-0.2-0.1-0.5,0.1-0.6,0.3l-1.5,2.6     c-1.4-0.1-2.9,0-4.3,0.4l-1.9-2.3c-0.2-0.2-0.4-0.2-0.7-0.2l-1,0.5l-1,0.5c-0.2,0.1-0.4,0.4-0.3,0.6l0.6,3     c-0.6,0.4-1.1,0.9-1.7,1.4c-0.5,0.5-1,1.1-1.4,1.7l-3-0.6c-0.2,0-0.5,0.1-0.6,0.3l-0.5,1l-0.5,1c-0.1,0.2,0,0.5,0.2,0.7l2.3,1.9     c-0.4,1.4-0.5,2.9-0.4,4.3l-2.6,1.5c-0.2,0.1-0.3,0.4-0.3,0.6l0.3,1l0.3,1c0.1,0.2,0.3,0.4,0.5,0.4l3,0c0.6,1.3,1.4,2.5,2.5,3.5     l-1.1,2.8C22.3,45.5,22.4,45.8,22.6,45.9z M38,28.1c2.9,2.9,2.9,7.6,0,10.5c-2.9,2.9-7.6,2.9-10.5,0c-2.9-2.9-2.9-7.6,0-10.5     C30.4,25.2,35.1,25.2,38,28.1z"/>
+				</svg>
+				
+
+				
+			</div>
+	
+	<div class="toolsWrapper righttoolBox">
+			<div class="toolBox">
+					<div class="horizontalSVG">
+						<svg width="38px" height="38px" viewBox="0 0 38 38" class="pen toolActive" data-tool="pencil">
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							<path class="toolCircleReverse" fill="white" d="M16.79,30.924H8.413v-8.375l14.229-14.23c1.124-1.12,3.086-1.12,4.209,0l4.168,4.169
+								c1.16,1.16,1.16,3.048,0,4.208L16.79,30.924z M9.741,29.597h5.17l-5.17-5.171V29.597z M10.018,22.824l6.496,6.494l11.124-11.124
+								L26.345,16.9l-9.138,9.138l-0.94-0.94l9.139-9.137l-2.027-2.027l-9.141,9.139l-0.939-0.94l9.14-9.138l-1.296-1.295L10.018,22.824z
+								 M22.081,10.76l6.496,6.495l1.502-1.499c0.642-0.641,0.642-1.688,0-2.329L25.91,9.258c-0.62-0.619-1.709-0.619-2.327,0L22.081,10.76
+								z"/>
+						</svg>
+						
+						<svg width="38px" height="38px" viewBox="0 0 38 38" class="highlighter"  data-tool="highlighter" >
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>						
+								
+							<g class="toolCircleReverse" fill="white">
+								<rect x="5.5" y="26.5" width="6" height="2"/>
+								<path d="M32.51,11.86l-3.696-3.385c-0.896-0.822-2.376-0.748-3.269,0.115L14.683,18.673
+									c-0.46,0.443-0.708,1.033-0.698,1.66c0.004,0.324,0.078,0.635,0.212,0.922l-1.747,4.137l0.995,0.939l-1.741,1.762l2.725,1.023
+									l1.004-0.908l0.979,0.924l4.047-1.929c0.396,0.3,0.871,0.473,1.365,0.473c0.682,0,1.322-0.309,1.768-0.86l9.08-11.674
+									C33.497,14.119,33.428,12.71,32.51,11.86z M16.701,27.276l-2.404-2.273l1.007-2.385c1.943,1.851,3.073,2.918,3.743,3.539
+									L16.701,27.276z M31.455,14.179l-9.079,11.674c-0.142,0.176-0.338,0.273-0.554,0.273c-0.049,0-0.11-0.014-0.174-0.029
+									l-0.199-0.098c-0.039-0.024-0.076-0.033-0.115-0.069l-5.562-5.098c-0.151-0.14-0.237-0.324-0.239-0.52
+									c0-0.194,0.077-0.381,0.213-0.515L26.611,9.714c0.189-0.183,0.432-0.289,0.666-0.289c0.186,0,0.351,0.065,0.488,0.192l3.694,3.385
+									C31.816,13.33,31.732,13.837,31.455,14.179z"/>
+								<path d="M26.953,10.512l-9.778,9.098c-0.206,0.191-0.218,0.513-0.026,0.718c0.074,0.077,0.164,0.13,0.262,0.15
+									c0.158,0.035,0.329-0.004,0.458-0.123l9.774-9.1c0.207-0.19,0.217-0.512,0.026-0.717C27.477,10.333,27.156,10.321,26.953,10.512z"
+									/>
+							</g>
+						</svg>
+					
+						<svg width="130px" height="38px" viewBox="0 0 130 38" class="border" >
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<path class="toolCircleReverse" fill="white" d="M12.443,25.464c3.537,3.539,9.302,3.543,12.84,0c1.873-1.873,2.57-3.713,2.57-6.772v-8.637h-8.638
+								c-3.067,0-4.902,0.696-6.772,2.57c-1.715,1.714-2.66,3.992-2.66,6.42C9.783,21.47,10.728,23.749,12.443,25.464z M13.58,13.779
+								c1.537-1.54,3.045-2.112,5.563-2.112h7.097v7.094c0,2.517-0.572,4.024-2.109,5.566c-2.906,2.91-7.643,2.906-10.551,0
+								c-1.408-1.409-2.185-3.283-2.185-5.274C11.395,17.059,12.171,15.187,13.58,13.779z"/>
+							<g class="toolExpand" style="transform: translateX(-133px);">
+								<path style="transform: scaleX(-1) translateX(-171px);" fill="#9F9F9F" d="M129.197,13.737c-2.322-8.104-9.83-13.766-18.254-13.766C110.675-0.028,34.888,0,34.888,0
+								c3.812,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681C39.351,33.575,37.308,36,34.9,38
+								c0,0,75.708-0.026,75.827-0.026c1.764,0,3.627-0.25,5.341-0.738c4.877-1.397,8.967-4.61,11.429-9.047
+								C129.955,23.749,130.589,18.62,129.197,13.737z"/>
+								
+								
+								<g data-stroke="10" >
+									<path fill="#231F20" d="M96.156,25.086c4.043,4.042,10.625,4.047,14.666,0c2.141-2.139,2.938-4.24,2.938-7.735V7.486h-9.866
+									c-3.504,0-5.6,0.795-7.738,2.937c-1.957,1.958-3.037,4.56-3.037,7.331S94.199,23.128,96.156,25.086z M97.455,11.74
+									c1.756-1.759,3.48-2.414,6.355-2.414h8.107v8.104c0,2.874-0.654,4.597-2.41,6.358c-3.32,3.324-8.729,3.318-12.053,0
+									c-1.607-1.61-2.494-3.749-2.494-6.024C94.96,15.485,95.847,13.348,97.455,11.74z"/>
+									<circle  cx="106" cy="19" r="14" fill="transparent"/>
+								</g>
+								<g data-stroke="5" >
+									<path fill="#231F20" d="M75.887,28.27C75.886,28.27,75.886,28.27,75.887,28.27c-1.874,0-3.633-0.728-4.954-2.048
+									c-1.322-1.323-2.051-3.081-2.051-4.951c0-1.87,0.729-3.627,2.051-4.95c1.445-1.447,2.859-1.984,5.219-1.984h6.67v6.667
+									c0,2.357-0.538,3.771-1.985,5.218C79.517,27.542,77.759,28.27,75.887,28.27z M76.097,15.852c-1.855,0-2.965,0.42-4.093,1.551
+									c-1.035,1.035-1.604,2.411-1.604,3.875c0,1.462,0.569,2.838,1.604,3.874c1.034,1.033,2.411,1.603,3.878,1.603
+									c1.466,0,2.841-0.569,3.872-1.603c1.129-1.132,1.548-2.241,1.548-4.095v-5.205H76.097z"/>
+									<circle  cx="78" cy="21" r="11" fill="transparent"/>
+								</g>
+							
+								<g data-stroke="2">	
+									<path data-stroke="3" fill="#231F20" d="M53.875,28.37L53.875,28.37c-1.362-0.001-2.642-0.529-3.602-1.49c-0.962-0.962-1.491-2.24-1.491-3.6
+										s0.529-2.638,1.491-3.6c1.051-1.053,2.078-1.444,3.789-1.444h4.856v4.855c0,1.688-0.405,2.75-1.444,3.788
+										C56.516,27.841,55.238,28.37,53.875,28.37z M54.023,19.596c-1.282,0-2.012,0.276-2.789,1.054c-0.704,0.703-1.092,1.64-1.092,2.636
+										c0,0.995,0.388,1.931,1.092,2.636c0.704,0.702,1.641,1.09,2.639,1.09c0.997,0,1.933-0.388,2.635-1.09
+										c0.775-0.778,1.051-1.509,1.051-2.792v-3.533H54.023z" />
+									<circle  cx="56" cy="21" r="11" fill="transparent"/>
+								</g>
+							</g>
+						</svg>
+					
+						<svg width="223.5px" height="38px" viewBox="0 0 223.5 38" class="color">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle" />						
+							<g class="toolCircleReverse">
+								
+									<path fill="#231F20" d="M32.442,18.426c0-3.626-1.641-6.867-4.219-9.029l-7.277,9.264H32.43
+									C32.43,18.582,32.442,18.505,32.442,18.426z"/>
+									<path fill="#9F9F9F" d="M31.93,18.91H21.446c-0.23,0-0.408-0.094-0.487-0.256c-0.079-0.163-0.043-0.36,0.1-0.542l6.66-8.477
+									c0.256-0.328,0.697-0.275,1.01,0.001c1.382,1.224,3.964,5.119,3.964,8.789v0.079C32.667,18.882,32.102,18.91,31.93,18.91z
+									M21.459,18.41H31.93c0.114,0,0.204-0.014,0.262-0.028c-0.031-3.495-2.368-7.134-3.858-8.438c-0.082-0.071-0.154-0.086-0.223,0
+									L21.459,18.41z"/>	
+									<path fill="#0000FF" d="M19.959,6.083c-0.832,0-1.645,0.089-2.428,0.253l2.434,11.488l0.023,0.018l7.396-9.122
+									C25.358,7.073,22.776,6.083,19.959,6.083z"/>
+									<path fill="#FF0000" d="M8.127,12.842l10.469,5.302l0.027-0.006l-2.47-11.484C12.639,7.405,9.713,9.725,8.127,12.842z"/>
+									<path fill="#FFFF00" d="M6.481,19.257c0,1.711,0.373,3.332,1.027,4.8l10.715-4.792l0.012-0.026L7.766,13.925
+									C6.95,15.528,6.481,17.336,6.481,19.257z"/>
+									<path fill="#FFFFFF" d="M8.217,25.115c1.459,3.193,4.301,5.615,7.762,6.512l2.932-11.359l-0.014-0.026L8.217,25.115z"/>
+									<path fill="#00E600" d="M17.239,31.736c0.848,0.195,1.729,0.308,2.637,0.308c2.738,0,5.252-0.942,7.254-2.508l-7.234-9.237
+									l-0.029-0.006L17.239,31.736z"/>
+									<path fill="#A000FF" d="M20.807,19.686l-0.02,0.02l7.232,9.247c2.703-2.117,4.455-5.384,4.521-9.066L20.807,19.686z"/>
+								
+								
+							</g>
+							
+							<g class="toolExpand" style="transform: translateX(-226px);">
+								<path style="transform: scaleX(-1) translateX(-264px);" fill="#9F9F9F" d="M222.697,13.786c-2.322-8.104-9.83-13.766-18.254-13.766c-0.263,0-0.525,0.017-0.788,0.028H34.912
+									c3.81,3,6.724,7.174,8.134,12.102c1.797,6.291,1.045,12.961-2.123,18.681c-1.549,2.793-3.591,5.217-6,7.217h169.149v-0.041
+									c0.119,0.002,0.237,0.015,0.357,0.015c1.764,0,3.527-0.25,5.242-0.736c4.875-1.399,8.916-4.611,11.375-9.047
+									C223.506,23.798,224.09,18.669,222.697,13.786z"/>
+								<path data-color="#000000" d="M58.729,27.837c-5.018,0-9.084-4.067-9.084-9.084c0-5.018,4.066-9.087,9.084-9.087c5.02,0,9.086,4.069,9.086,9.087
+									C67.814,23.77,63.748,27.837,58.729,27.837z"/>
+								<path data-color="#0000FF" fill="#0000FF" d="M83.354,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087s9.084,4.069,9.084,9.087
+									C92.438,23.77,88.371,27.837,83.354,27.837z"/>
+								<path data-color="#FF0000" fill="#FF0000" d="M107.977,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087
+									c5.02,0,9.083,4.069,9.083,9.087C117.061,23.77,112.996,27.837,107.977,27.837z"/>
+								<path data-color="#FFFF00" fill="#FFFF00" d="M132.6,27.837c-5.018,0-9.084-4.067-9.084-9.084c0-5.018,4.066-9.087,9.084-9.087
+									c5.021,0,9.086,4.069,9.086,9.087C141.686,23.77,137.619,27.837,132.6,27.837z"/>
+								<path data-color="#FFFFFF" fill="#FFFFFF" d="M157.225,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087
+									c5.019,0,9.084,4.069,9.084,9.087C166.309,23.77,162.242,27.837,157.225,27.837z"/>
+								<path data-color="#00E600" fill="#00E600" d="M181.848,27.837c-5.018,0-9.086-4.067-9.086-9.084c0-5.018,4.068-9.087,9.086-9.087
+									c5.019,0,9.084,4.069,9.084,9.087C190.932,23.77,186.865,27.837,181.848,27.837z"/>
+								<path data-color="#A000FF" fill="#A000FF" d="M206.471,27.837c-5.018,0-9.084-4.067-9.084-9.084c0-5.018,4.066-9.087,9.084-9.087
+									c5.021,0,9.086,4.069,9.086,9.087C215.557,23.77,211.49,27.837,206.471,27.837z"/>
+							</g>
+						</svg>
+						
+						<svg width="38px" height="38px" viewBox="0 0 38 38" class="text" data-tool="text">
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							<g class="toolCircleReverse" fill="white">
+								<path d="M8.348,9.761v11.583l2,1.832V23.17l4.739,4.592h-0.007l2.037,2h11.23v-20H8.348z M12.459,22.861l2.8-0.045
+									l0.046,2.797L12.459,22.861z M26.348,27.762H17.12l-0.014-6.541l-6.758,0.025v-9.485h16V27.762z"/>
+								<rect x="12.261" y="13.84" width="12" height="1.846"/>
+								<rect x="12.261" y="17.414" width="12" height="1.846"/>
+								<rect x="19.081" y="21.295" width="5.181" height="1.846"/>
+							</g>
+						</svg>
+						
+					
+						<svg width="150px" height="38px" viewBox="0 0 150 38" class="square">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<path  class="toolCircleReverse" fill="white" d="M10.057,9.247v19.25h19.246V9.247H10.057z M27.371,26.561H11.988V11.179h15.382V26.561z"/>
+							
+							<g class="toolExpand" style="transform: translateX(-149px);">
+							
+								<path style="transform: scaleX(-1) translateX(-187px);" fill="#9F9F9F" d="M149.197,13.737c-2.322-8.104-9.83-13.766-18.254-13.766C130.675-0.028,34.888,0,34.888,0
+								c3.812,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681C39.351,33.575,37.308,36,34.9,38
+								c0,0,95.708-0.026,95.827-0.026c1.764,0,3.627-0.25,5.341-0.738c4.877-1.397,8.967-4.61,11.429-9.047
+								C149.955,23.749,150.589,18.62,149.197,13.737z"/>
+								<g data-tool="rectangle" data-rectangle="stroke">
+									<path  d="M53.115,9.797v18.905h18.904V9.797H53.115z M70.119,26.803H55.013V11.695h15.105V26.803z"/>
+									<circle  cx="63" cy="19" r="13" fill="transparent"/>
+								</g>
+								
+								<g data-tool="rectangle" data-rectangle="fill">
+									<polygon points="82.167,14.583 84.75,12 82.814,12 82.167,12.647 	"/>
+									<polygon points="82.167,18.565 88.733,12 86.796,12 82.167,16.63 	"/>
+									<polygon points="82.167,22.547 92.712,12 90.777,12 82.167,20.611 	"/>
+									<polygon points="82.167,26.525 96.693,12 94.756,12 82.167,24.59 	"/>
+									<polygon points="85.671,27 97.167,15.503 97.167,13.571 83.739,27 	"/>
+									<polygon points="89.652,27 97.167,19.487 97.167,17.551 87.717,27 	"/>
+									<polygon points="93.63,27 97.167,23.464 97.167,21.531 91.698,27 	"/>
+									<polygon points="97.167,27 97.167,25.51 95.676,27 	"/>
+									<circle  cx="90" cy="19" r="13" fill="transparent"/>								
+								</g>
+								<g data-tool="rectangle" data-rectangle="inverse">
+									<polygon points="109.629,8.25 108.181,8.25 108.181,9.698 	"/>
+									<polygon points="108.259,13.926 113.61,8.25 111.675,8.25 108.259,11.991 	"/>
+									<polygon points="108.259,17.904 117.589,8.25 115.654,8.25 108.259,15.969 	"/>
+									<polygon points="108.259,21.887 121.57,8.25 119.636,8.25 108.259,19.952 	"/>
+									<polygon points="108.259,25.865 125.55,8.25 123.614,8.25 108.259,23.93 	"/>
+									<polygon points="108.259,29.846 129.531,8.25 127.593,8.25 108.259,27.911 	"/>
+									<polygon points="111.772,30.25 130.259,12.091 130.259,10.158 109.84,30.25 	"/>
+									<polygon points="115.755,30.25 130.259,16.077 130.259,14.139 113.819,30.25 	"/>
+									<polygon points="119.736,30.25 130.259,20.053 130.259,18.119 117.8,30.25 	"/>
+									<polygon points="123.714,30.25 130.259,24.034 130.259,22.098 121.779,30.25 	"/>
+									<polygon points="127.695,30.25 130.259,28.014 130.259,26.08 125.76,30.25 	"/>
+									<path fill="#FFFFFF" d="M126.603,27.051H111.49V11.944h15.113V27.051z"/>
+									<circle  cx="107" cy="19" r="13" fill="transparent"/>
+								</g>
+							
+						</svg>
+					
+						<svg width="150px" height="38px" viewBox="0 0 150 38" class="circle">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<path class="toolCircleReverse" fill="white" d="M19.167,6.788c-6.746,0-12.212,5.467-12.212,12.213c0,6.742,5.466,12.211,12.212,12.211
+								c6.744,0,12.21-5.469,12.21-12.211C31.377,12.255,25.911,6.788,19.167,6.788z M19.167,29.298c-5.689,0-10.3-4.609-10.3-10.297
+								c0-5.688,4.611-10.301,10.3-10.301c5.687,0,10.298,4.612,10.298,10.301C29.465,24.688,24.854,29.298,19.167,29.298z"/>
+							<g class="toolExpand" style="transform: translateX(-149px);">
+								<path style="transform: scaleX(-1) translateX(-187px);" fill="#9F9F9F" d="M149.197,13.737c-2.322-8.104-9.83-13.766-18.254-13.766C130.675-0.028,34.888,0,34.888,0
+								c3.812,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681C39.351,33.575,37.308,36,34.9,38
+								c0,0,95.708-0.026,95.827-0.026c1.764,0,3.627-0.25,5.341-0.738c4.877-1.397,8.967-4.61,11.429-9.047
+								C149.955,23.749,150.589,18.62,149.197,13.737z"/>
+								<g data-tool="ellipse" data-rectangle="fill">
+									<g>
+										<path d="M91.361,10.972c-2.72,0.767-4.857,2.905-5.625,5.625L91.361,10.972z"/>
+									</g>
+									<path d="M94.01,10.688c-0.005,0-8.572,7.917-8.572,7.917c0,0.006,0,0.011,0,0.017c0,0.551,0.021,1.142,0.125,1.662l9.794-9.415
+										C94.835,10.765,94.562,10.688,94.01,10.688z"/>
+									<path d="M86.625,23.055L97.818,11.86c-0.377-0.23-0.771-0.434-1.184-0.602L86.023,21.872C86.19,22.285,86.394,22.679,86.625,23.055
+										z"/>
+									<g>
+										<path d="M98.91,12.657l-11.49,11.489c0.276,0.318,0.574,0.616,0.896,0.889l11.483-11.482C99.527,13.23,99.228,12.933,98.91,12.657
+											z"/>
+									</g>
+									<path d="M90.621,26.402l10.546-10.547c-0.163-0.417-0.359-0.816-0.586-1.197L89.422,25.816
+										C89.803,26.043,90.203,26.24,90.621,26.402z"/>
+									<g>
+										<path d="M101.728,18.812c0-0.508-0.053-1.003-0.142-1.485l-9.496,9.495c0.482,0.089,0.977,0.142,1.483,0.142
+											c0.058,0,0.113-0.008,0.17-0.009l7.976-7.976C101.721,18.922,101.728,18.868,101.728,18.812z"/>
+									</g>
+									<path d="M101.366,21.219L95.985,26.6C98.55,25.807,100.574,23.783,101.366,21.219z"/>
+									<circle  cx="92" cy="19" r="13" fill="transparent"/>
+								</g>
+								<g data-tool="ellipse" data-rectangle="inverse">
+									<polygon points="111.167,20.917 124.594,7 122.649,7 111.167,18.972 	"/>
+									<polygon points="111.167,24.912 128.59,7 126.648,7 111.167,22.969 	"/>
+									<polygon points="111.167,28.91 132.587,7 130.644,7 111.167,26.967 	"/>
+									<polygon points="114.754,29 133.167,11.081 133.167,9.138 112.815,29 	"/>
+									<polygon points="118.751,29 133.167,15.08 133.167,13.137 116.809,29 	"/>
+									<polygon points="122.75,29 133.167,19.076 133.167,17.132 120.807,29 	"/>
+									<polygon points="126.747,29 133.167,23.074 133.167,21.132 124.804,29 	"/>
+									<polygon points="130.746,29 133.167,27.071 133.167,25.129 128.803,29 	"/>
+									<polygon points="112.601,7.468 111.146,7.468 111.146,8.923 	"/>
+									<polygon points="111.167,12.921 116.598,7 114.655,7 111.167,10.978 	"/>
+									<polygon points="111.167,16.917 120.595,7 118.652,7 111.167,14.974 	"/>
+									<path fill="#FFFFFF" d="M121.9,27.402c-4.902,0-8.875-3.971-8.875-8.872c0-4.899,3.973-8.872,8.875-8.872
+										c4.9,0,8.873,3.973,8.873,8.872C130.773,23.432,126.8,27.402,121.9,27.402z"/>
+									<circle  cx="122" cy="19" r="14" fill="transparent"/>	
+								</g>
+								<g data-tool="ellipse" data-rectangle="stroke">
+									<path  d="M63.584,6.812c-6.707,0-12.145,5.438-12.145,12.147c0,6.707,5.438,12.146,12.145,12.146c6.709,0,12.146-5.439,12.146-12.146
+										C75.731,12.25,70.293,6.812,63.584,6.812z M63.584,29.203c-5.658,0-10.244-4.586-10.244-10.244c0-5.657,4.586-10.245,10.244-10.245
+										s10.244,4.588,10.244,10.245C73.829,24.617,69.243,29.203,63.584,29.203z"/>
+									<circle  cx="63" cy="19" r="13" fill="transparent"/>
+								</g>
+							</g>
+						</svg>
+						
+						
+						<svg width="146.167px" height="38px" viewBox="0 0 146.167 38" class="erase">
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							
+							
+							<g fill="white" class="toolCircleReverse">
+								<path d="M30.743,17.438c0.854-0.852,1.324-1.989,1.324-3.2c0-1.217-0.471-2.353-1.324-3.205l-4.166-4.167
+									c-1.705-1.704-4.701-1.704-6.404,0l-9.969,9.964c-1.763,1.768-1.763,4.641,0.003,6.409l4.168,4.166
+									c0.853,0.854,1.991,1.32,3.202,1.32c0.014,0,0.027-0.004,0.041-0.004h13.76v-1.373H20.839L30.743,17.438z M21.144,7.837
+									c0.59-0.593,1.383-0.918,2.229-0.918c0.847,0,1.641,0.325,2.232,0.918l4.168,4.168c0.594,0.594,0.918,1.386,0.918,2.232
+									c0,0.843-0.324,1.635-0.918,2.229l-4.495,4.496l-8.631-8.628L21.144,7.837z M15.349,26.432l-4.17-4.166
+									c-1.229-1.23-1.23-3.233,0-4.465l4.496-4.495l8.631,8.63l-4.496,4.496C18.621,27.617,16.532,27.617,15.349,26.432z"/>
+								<circle cx="12.478" cy="28.036" r="0.687"/>
+								<path d="M8.909,26.768c-0.447,0.447-0.447,1.174,0,1.619c0.443,0.447,1.172,0.447,1.617,0
+									c0.449-0.445,0.449-1.172,0-1.619C10.083,26.318,9.353,26.318,8.909,26.768z"/>
+							</g>
+							<g class="toolExpand" style="transform: translateX(-149px);">
+								<path style="transform: scaleX(-1) translateX(-187px);" fill="#9F9F9F" d="M145.203,13.766C142.881,5.662,135.373,0,126.949,0c-0.268,0-0.534,0.017-0.802,0.028H34.894
+									c3.811,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.962-2.123,18.681c-1.549,2.793-3.592,5.218-6,7.218h91.672v-0.041
+									c0.12,0.002,0.238,0.015,0.359,0.015c1.762,0,3.523-0.25,5.238-0.738c4.877-1.397,8.916-4.61,11.377-9.047
+									C146.012,23.777,146.596,18.648,145.203,13.766z"/>
+								<g data-eraser="true">
+									<path fill="#231F20" d="M60.467,28.783c-1.169,0-2.265-0.45-3.087-1.272l-4.016-4.017c-1.701-1.703-1.701-4.472-0.002-6.176
+										l9.605-9.602c1.642-1.643,4.528-1.643,6.173,0l4.016,4.016c0.82,0.822,1.275,1.917,1.275,3.088c0,1.168-0.455,2.265-1.275,3.085
+										l-9.601,9.605C62.729,28.333,61.636,28.783,60.467,28.783z M66.051,7.768c-0.814,0-1.578,0.314-2.146,0.886L54.3,18.256
+										c-1.186,1.187-1.184,3.116,0,4.302l4.018,4.017c1.143,1.142,3.158,1.142,4.3,0l9.601-9.605c0.572-0.572,0.887-1.335,0.887-2.148
+										c0-0.814-0.314-1.578-0.887-2.15l-4.016-4.017C67.631,8.082,66.867,7.768,66.051,7.768z"/>			
+									<rect x="56.718" y="16.949" transform="matrix(0.7071 0.7071 -0.7071 0.7071 30.9808 -39.5726)" fill="#231F20" width="13.085" height="1.326"/>
+									<circle fill-rule="evenodd" clip-rule="evenodd" fill="#231F20" cx="55.553" cy="28.12" r="0.662"/>
+									<path fill-rule="evenodd" clip-rule="evenodd" fill="#231F20" d="M53.673,26.896c-0.428-0.432-1.133-0.432-1.563,0
+										s-0.43,1.132,0,1.562c0.43,0.432,1.133,0.432,1.563,0C54.106,28.028,54.103,27.328,53.673,26.896z"/>
+									<rect x="60.492" y="27.457" fill="#231F20" width="13.276" height="1.322"/>
+									<circle  cx="64" cy="19" r="15" fill="transparent"/>	
+								</g>
+								<g data-clear="true">
+									<path fill="#231F20" d="M135.008,28.982h-17.969V12.694h17.969V28.982z M118.363,27.66h15.322V14.018h-15.322V27.66z"/>
+										<path fill="#231F20" d="M130.672,10.68h-9.293V7.622c0-1.126,0.916-2.041,2.041-2.041h5.205c1.129,0,2.047,0.915,2.047,2.041
+											V10.68z M122.703,9.357h6.639V7.622c0-0.396-0.318-0.718-0.717-0.718h-5.205c-0.396,0-0.717,0.322-0.717,0.718V9.357z"/>
+										<rect x="120.996" y="15.896" fill="#231F20" width="1.324" height="9.887"/>
+										<rect x="125.363" y="15.896" fill="#231F20" width="1.324" height="9.887"/>
+										<rect x="129.729" y="15.896" fill="#231F20" width="1.324" height="9.887"/>
+										<path fill="#231F20" d="M136.158,14.018h-20.27v-3.54c0-0.619,0.502-1.12,1.125-1.12h18.023c0.617,0,1.121,0.501,1.121,1.12
+											V14.018z M117.213,12.694h17.621V10.68h-17.621V12.694z"/>
+									<circle  cx="125" cy="18" r="15" fill="transparent"/>	
+								</g>
+								
+								<g class="highlighter" data-last="true">
+									<path fill="#231F20" d="M96.551,9.081l-0.004-3.09l-6.582,3.717l6.592,3.908l-0.004-2.958c3.928,0.711,6.908,4.142,6.908,8.273
+										c0,4.647-3.766,8.413-8.412,8.413c-2.846,0-5.359-1.408-6.881-3.568l-1.26,0.924c1.809,2.546,4.779,4.208,8.141,4.208
+										c5.508,0,9.975-4.468,9.975-9.977C105.023,13.933,101.345,9.807,96.551,9.081z"/>								
+									<circle  cx="96" cy="18" r="15" fill="transparent"/>
+								</g>
+							</g>
+						</svg>
+						
+						<svg width="130px" height="38px" viewBox="0 0 130 38" class="zoom" >
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/> 
+							
+							
+							<g fill="white" class="toolCircleReverse">
+								<path  d="M16.984,24.59c-2.395,0-4.649-0.934-6.344-2.627c-3.498-3.499-3.498-9.191,0-12.689
+									c1.694-1.694,3.949-2.628,6.344-2.628s4.648,0.934,6.344,2.628c3.498,3.498,3.498,9.19,0,12.689
+									C21.633,23.656,19.379,24.59,16.984,24.59z M16.984,7.994c-2.037,0-3.951,0.794-5.391,2.233c-2.973,2.974-2.973,7.81,0,10.783
+									c1.439,1.439,3.354,2.232,5.391,2.232s3.951-0.793,5.39-2.232c2.976-2.973,2.976-7.809,0-10.783
+									C20.936,8.788,19.021,7.994,16.984,7.994z"/>
+								<path d="M29.162,30.137c-0.63,0-1.219-0.242-1.66-0.684l-7.011-7.012l0.69-0.453
+									c0.426-0.285,0.83-0.613,1.192-0.979c0.368-0.365,0.696-0.77,0.979-1.195l0.455-0.692l7.011,7.012
+									c0.44,0.441,0.683,1.031,0.683,1.66c0,0.627-0.242,1.215-0.683,1.658C30.378,29.895,29.788,30.137,29.162,30.137z M22.585,22.629
+									l5.87,5.871c0.372,0.373,1.033,0.377,1.412,0c0.186-0.189,0.29-0.438,0.29-0.705s-0.104-0.518-0.29-0.705l-5.871-5.871
+									c-0.209,0.26-0.432,0.51-0.668,0.744C23.093,22.197,22.846,22.422,22.585,22.629z"/>
+							</g>
+							<g class="toolExpand"  style="transform: translateX(-129px);">
+								<path fill="#9F9F9F" style="transform: scaleX(-1) translateX(-168px);" d="M162.529,13.766C160.207,5.663,152.699,0,144.275,0c-0.277,0-0.553,0.017-0.83,0.029H34.452
+								c3.813,3,6.725,7.174,8.135,12.102c1.797,6.291,1.045,12.96-2.123,18.679c-1.549,2.793-3.592,5.219-6,7.219h109.44v-0.042
+								c0.119,0.002,0.237,0.015,0.357,0.015c1.764,0,3.525-0.25,5.24-0.738c4.877-1.396,8.916-4.609,11.377-9.047
+								C163.338,23.777,163.922,18.649,162.529,13.766z"></path>
+								<g data-tool="zoom" style="transform: translateX(-35px);">
+										<path fill="#231F20"  d="M76.621,26.084l-6.1-6.098c1.976-3.448,1.502-7.929-1.439-10.873c-1.705-1.705-3.973-2.643-6.383-2.643
+										c-2.412,0-4.68,0.938-6.387,2.645c-3.52,3.52-3.52,9.248,0,12.767c1.707,1.707,3.975,2.646,6.385,2.646
+										c1.603,0,3.138-0.423,4.491-1.203l6.095,6.096c0.441,0.445,1.039,0.689,1.67,0.689c0.629,0,1.225-0.244,1.668-0.689
+										s0.688-1.037,0.688-1.67C77.309,27.121,77.064,26.527,76.621,26.084z M57.271,20.922c-2.988-2.99-2.988-7.857,0-10.847
+										c1.449-1.451,3.379-2.248,5.428-2.248s3.973,0.797,5.422,2.246c2.994,2.992,2.994,7.861,0,10.849
+										c-0.317,0.317-0.66,0.598-1.019,0.851c-0.055,0.039-0.106,0.083-0.163,0.119c-1.246,0.833-2.709,1.28-4.243,1.28
+										C60.65,23.172,58.721,22.373,57.271,20.922z M75.66,28.461c-0.377,0.379-1.043,0.377-1.418,0l-5.908-5.906
+										c0.014-0.012,0.026-0.025,0.041-0.036c0.245-0.199,0.482-0.409,0.708-0.636c0.227-0.227,0.438-0.464,0.635-0.707
+										c0.012-0.015,0.025-0.026,0.037-0.041l5.906,5.908c0.189,0.188,0.293,0.439,0.293,0.709S75.85,28.273,75.66,28.461z"/>
+										<polygon fill="#231F20" points="66.813,14.821 63.377,14.821 63.377,11.385 62.02,11.385 62.02,14.821 58.584,14.821 
+										58.584,16.178 62.02,16.178 62.02,19.614 63.377,19.614 63.377,16.178 66.813,16.178 	"/>
+										<circle cx="66" cy="18" r="15" fill="transparent"></circle>
+								</g>
+								<g data-tool="doubleZoom"  style="transform: translateX(-35px);">
+										<path fill="#231F20"  d="M110.519,26.084l-6.1-6.098c1.976-3.448,1.502-7.929-1.439-10.873c-1.705-1.705-3.973-2.643-6.383-2.643
+										c-2.412,0-4.68,0.938-6.387,2.645c-3.52,3.52-3.52,9.248,0,12.767c1.707,1.707,3.975,2.646,6.385,2.646
+										c1.604,0,3.138-0.423,4.49-1.203l6.096,6.096c0.441,0.445,1.039,0.689,1.67,0.689c0.629,0,1.225-0.244,1.668-0.689
+										s0.688-1.037,0.688-1.67C111.206,27.121,110.962,26.527,110.519,26.084z M91.169,20.922c-2.988-2.99-2.988-7.857,0-10.847
+										c1.449-1.451,3.379-2.248,5.428-2.248s3.973,0.797,5.422,2.246c2.994,2.992,2.994,7.861,0,10.849
+										c-0.316,0.317-0.66,0.598-1.019,0.851c-0.055,0.039-0.106,0.083-0.162,0.119c-1.247,0.833-2.709,1.28-4.243,1.28
+										C94.548,23.172,92.618,22.373,91.169,20.922z M109.558,28.461c-0.377,0.379-1.043,0.377-1.418,0l-5.908-5.906
+										c0.015-0.012,0.026-0.025,0.041-0.036c0.244-0.199,0.481-0.409,0.707-0.636c0.227-0.227,0.438-0.464,0.636-0.707
+										c0.012-0.015,0.024-0.026,0.036-0.041l5.906,5.908c0.189,0.188,0.293,0.439,0.293,0.709S109.747,28.273,109.558,28.461z"/>
+										<path fill="#231F20" d="M101.88,17.457h-3.078l1.319-1.25c1.039-0.949,1.739-1.639,1.739-2.648c0-1.379-1.05-2.129-2.339-2.129
+										c-1.31,0-2.188,0.74-2.349,1.939l1.169,0.149c0.11-0.6,0.51-0.979,1.149-0.979c0.689,0,1.109,0.42,1.109,1.08
+										c0,0.589-0.449,1.079-1.259,1.858l-2.209,2.109v0.939h4.747V17.457z"/>
+										<polygon fill="#231F20" points="95.049,13.218 93.544,14.723 92.053,13.233 91.282,14.004 92.772,15.495 91.268,17 92.066,17.799 
+										93.572,16.293 95.07,17.792 95.841,17.021 94.343,15.523 95.848,14.018 	"/>
+										<circle cx="100" cy="18" r="15" fill="transparent"></circle>
+								</g>
+								<g  data-tool="unzoom" style="transform: translateX(-35px);">
+										<path fill="#231F20" d="M144.415,26.084l-6.1-6.098c1.976-3.448,1.502-7.929-1.439-10.873c-1.705-1.705-3.973-2.643-6.383-2.643
+										c-2.412,0-4.68,0.938-6.387,2.645c-3.52,3.52-3.52,9.248,0,12.767c1.707,1.707,3.975,2.646,6.385,2.646
+										c1.604,0,3.138-0.423,4.49-1.203l6.096,6.096c0.441,0.445,1.037,0.689,1.67,0.689c0.629,0,1.225-0.244,1.668-0.689
+										s0.688-1.037,0.688-1.67C145.103,27.121,144.858,26.527,144.415,26.084z M125.065,20.922c-2.988-2.99-2.988-7.857,0-10.847
+										c1.449-1.451,3.379-2.248,5.428-2.248s3.973,0.797,5.422,2.246c2.992,2.992,2.992,7.861,0,10.849
+										c-0.316,0.317-0.66,0.598-1.019,0.851c-0.055,0.039-0.106,0.083-0.162,0.119c-1.247,0.833-2.709,1.28-4.243,1.28
+										C128.444,23.172,126.515,22.373,125.065,20.922z M143.454,28.461c-0.377,0.379-1.043,0.377-1.418,0l-5.908-5.906
+										c0.015-0.012,0.026-0.025,0.041-0.036c0.244-0.199,0.481-0.409,0.707-0.636c0.227-0.227,0.438-0.464,0.636-0.707
+										c0.012-0.015,0.024-0.026,0.036-0.041l5.906,5.908c0.189,0.188,0.293,0.439,0.293,0.709S143.644,28.273,143.454,28.461z"/>
+										<rect x="126.378" y="14.821" fill="#231F20" width="8.229" height="1.357"/>
+										<circle cx="134" cy="18" r="15" fill="transparent"></circle>
+								</g>
+							
+						</svg>
+						
+						<svg width="38px" height="38px" viewBox="0 0 38 38"  data-hide="true">
+							
+							<circle fill="transparent" stroke="transparent" cx="19" cy="19" r="18.5" class="toolCircle"/>
+							<g class="toolCircleReverse" fill="white">
+								<rect x="14.706" y="14.643"  width="9.261" height="9.26"/>
+
+								<polygon  points="11.61,14.932 11.61,11.604 14.938,11.604 14.938,9.67 9.678,9.67 9.678,14.932 "/>
+								<polygon  points="23.662,11.604 26.992,11.604 26.992,14.932 28.924,14.932 28.924,9.67 23.662,9.67 "/>
+								<polygon  points="26.992,23.656 26.992,26.984 23.662,26.984 23.662,28.92 28.924,28.92 28.924,23.656 "/>
+								<polygon  points="14.938,26.984 11.61,26.984 11.61,23.656 9.678,23.656 9.678,28.92 14.938,28.92 "/>
+							</g>
+						</svg>
+					</div>
+					
+					
+					
+					
+				
+				</div>
+				<svg class="rightTool" x="0px" y="0px" width="55px" height="55px" viewBox="0 0 55 55" >
+							<path fill="#ffffff" d="M22.6,45.9l0.9,0.6l0.9,0.6c0.2,0.1,0.5,0.1,0.7,0l2.3-2c1.3,0.6,2.7,1,4.2,1.1l1,2.8     c0.1,0.2,0.3,0.4,0.6,0.4l1.1-0.1l1.1-0.1c0.2,0,0.5-0.2,0.5-0.5l0.5-3c1.4-0.4,2.7-1,3.9-1.8l2.6,1.5c0.2,0.1,0.5,0.1,0.7-0.1     l0.8-0.8l0.8-0.8c0.2-0.2,0.2-0.5,0.1-0.7l-1.5-2.6c0.8-1.2,1.4-2.5,1.8-3.9l3-0.5c0.2,0,0.4-0.3,0.5-0.5l0.1-1.1l0.1-1.1     c0-0.2-0.1-0.5-0.4-0.6l-2.8-1c-0.1-1.4-0.5-2.8-1.1-4.2l2-2.3c0.2-0.2,0.2-0.5,0-0.7L46,24.1l-0.6-0.9c-0.1-0.2-0.4-0.3-0.6-0.2     l-2.8,1.1c-1.1-1-2.3-1.9-3.5-2.5l0-3c0-0.2-0.2-0.5-0.4-0.5l-1-0.3l-1-0.3c-0.2-0.1-0.5,0.1-0.6,0.3l-1.5,2.6     c-1.4-0.1-2.9,0-4.3,0.4l-1.9-2.3c-0.2-0.2-0.4-0.2-0.7-0.2l-1,0.5l-1,0.5c-0.2,0.1-0.4,0.4-0.3,0.6l0.6,3     c-0.6,0.4-1.1,0.9-1.7,1.4c-0.5,0.5-1,1.1-1.4,1.7l-3-0.6c-0.2,0-0.5,0.1-0.6,0.3l-0.5,1l-0.5,1c-0.1,0.2,0,0.5,0.2,0.7l2.3,1.9     c-0.4,1.4-0.5,2.9-0.4,4.3l-2.6,1.5c-0.2,0.1-0.3,0.4-0.3,0.6l0.3,1l0.3,1c0.1,0.2,0.3,0.4,0.5,0.4l3,0c0.6,1.3,1.4,2.5,2.5,3.5     l-1.1,2.8C22.3,45.5,22.4,45.8,22.6,45.9z M38,28.1c2.9,2.9,2.9,7.6,0,10.5c-2.9,2.9-7.6,2.9-10.5,0c-2.9-2.9-2.9-7.6,0-10.5     C30.4,25.2,35.1,25.2,38,28.1z"/>
+				</svg>
+
+				
+			</div>
+	<div class="mainOptionsSpread">
+		<div class='blockPanel'></div>
+	</div>
+	<div class="mainOptions">
+	
+			
+				
+				
+			
+			
+			
+			
+			<div class="mainGroupLeft">
+			<div class="drop-Curtain">
+				<svg width="65px" height="65px" viewBox="0 0 65 65" class="drop-Curtainbtn">			
+					<path  d="M46,40.2c0,1.1-0.9,1.9-1.9,1.9H21c-1.1,0-1.9-0.9-1.9-1.9V21.9c0-1.1,0.9-1.9,1.9-1.9h23     c1.1,0,1.9,0.9,1.9,1.9V40.2z"/><line  x1="17.4" y1="20" x2="47.6" y2="20"/><line  x1="32.5" y1="42.7" x2="32.5" y2="46.5"/><circle  cx="32.5" cy="48.3" r="3"/> 
+				</svg> 
+			</div>
+			<div class="homeBtn">
+				<svg width="65px" height="65px" viewBox="0 0 65 65" class="spreadHomeBtn">
+					<path  d="M47.4,28.4L34,16.3c-0.9-0.8-2.3-0.8-3.2,0L17.4,28.5c-0.4,0.4-0.6,0.9-0.6,1.5c0,0.6,0.2,1.1,0.6,1.5c0.4,0.4,1,0.6,1.6,0.6c0.4,0,0.8-0.1,1.1-0.2v12.8c0,1.2,1,2.2,2.1,2.2h6v-9.2h8.3v9.2h6c1.2,0,2.2-1,2.2-2.2V31.9c0.3,0.1,0.7,0.2,1.1,0.2c0.6,0,1.3-0.2,1.7-0.6C48.2,30.6,48.2,29.2,47.4,28.4z"/>
+				</svg>
+			</div>
+			<div class="returnSallon" data-disabled="true">
+				<svg width="65px" height="65px" viewBox="0 0 65 65">
+					<path fill="#ffffff" d="M49.17,20.22H17.29a1.05,1.05,0,0,0-1.06,1.06V45.41a1.05,1.05,0,0,0,1.06,1.06H42.1a1.08,1.08,0,0,0,.81-.37L50,37.71a1.06,1.06,0,0,0,.25-.68V21.28A1.05,1.05,0,0,0,49.17,20.22Zm-1.06,15.9h-7v8.24h-8.4v-22H48.11Z" transform="translate(0 0)" />
+				</svg>
+			</div>
+			<div class="showAnswers" data-disabled="true">
+				<svg width="65px" height="65px" viewBox="0 0 65 65">
+					<path fill="#ffffff" style="transform: scale(1.3);" d="M27.568,19.735c-2.906-1.419-6.414-0.214-7.834,2.693c-1.421,2.907-0.215,6.415,2.691,7.834
+							c2.906,1.421,6.418,0.218,7.838-2.689C31.685,24.666,30.478,21.156,27.568,19.735z"/>
+					<path fill="#ffffff" style="transform: scale(1.3);" d="M24.942,34.905c-6.708,0-12.904-3.38-16.571-9.042c-0.343-0.527-0.342-1.207,0-1.734
+							c3.67-5.657,9.865-9.034,16.571-9.034c6.94,0,13.182,3.317,16.694,8.875c0.329,0.521,0.329,1.185,0,1.705
+							C37.982,31.455,31.74,34.905,24.942,34.905z M11.648,24.998c3.129,4.225,8.023,6.717,13.294,6.717c5.354,0,10.299-2.557,13.42-6.89
+							c-3.006-4.114-7.946-6.541-13.42-6.541C19.673,18.284,14.779,20.774,11.648,24.998z"/>
+				</svg>
+			</div>
+			<div class="videoBtn" data-disabled="true">
+				<svg width="65px" height="65px" viewBox="0 0 65 65">
+					<path fill="#ffffff" d="M47.5,27.9l-6,4.7v-2.8c0-1.9-1.5-3.4-3.4-3.4H21.9c-1.9,0-3.4,1.5-3.4,3.4V41c0,1.9,1.5,3.4,3.4,3.4H38     c1.9,0,3.4-1.5,3.4-3.4v-2.8l6,4.7c0.9,0.7,2.1-0.2,2.1-1.7V29.5C49.6,28.1,48.4,27.1,47.5,27.9z"/>
+					<path fill="#ffffff" d="M24.2,24.8c2.7,0,4.9-2.2,4.9-4.9c0-2.7-2.2-4.9-4.9-4.9c-2.7,0-4.9,2.2-4.9,4.9     C19.3,22.6,21.5,24.8,24.2,24.8z"/>
+					<path fill="#ffffff" d="M35.1,24.8c2.7,0,4.9-2.2,4.9-4.9c0-2.7-2.2-4.9-4.9-4.9c-2.7,0-4.9,2.2-4.9,4.9     C30.2,22.6,32.4,24.8,35.1,24.8z"/>
+				</svg>
+			</div>
+				<!-- <svg width="50px" height="50px" viewBox="0 0 50 50" class="returnSallon" data-disabled="true">
+					<path class="svgCircle" fill="#FFFFFF" d="
+						M24.989,50C13.9,49.998,4.025,42.545,0.969,31.876c-3.79-13.244,3.9-27.106,17.147-30.903C20.368,0.328,22.685,0,25.007,0
+						c11.084,0,20.961,7.451,24.014,18.111c1.838,6.424,1.069,13.173-2.168,19.016c-3.235,5.834-8.555,10.063-14.969,11.9
+						C29.628,49.672,27.311,50,24.991,50H24.989z"/>
+					<path class="svgInvert" fill="#737373" d="M40.366,13.117H11.061c-0.537,0-0.972,0.435-0.972,0.972v22.184c0,0.537,0.435,0.972,0.972,0.972h22.808
+						c0.286,0,0.558-0.126,0.743-0.346l6.498-7.706c0.147-0.175,0.229-0.396,0.229-0.626V14.089
+						C41.338,13.552,40.903,13.117,40.366,13.117z M39.394,27.734h-6.401v7.566h-7.722v-20.24h14.123V27.734z"/>
+										
+				</svg>
+				
+				
+				<svg width="50px" height="50px" viewBox="0 0 50 50" class="showAnswers" data-disabled="true">
+					<g>
+						<path class="svgCircle" fill="#FFFFFF" d="
+							M24.988,50C13.899,49.998,4.024,42.545,0.968,31.876c-3.79-13.244,3.9-27.106,17.147-30.903C20.367,0.328,22.684,0,25.006,0
+							C36.09,0,45.967,7.451,49.02,18.111c1.838,6.424,1.069,13.173-2.168,19.016c-3.235,5.834-8.555,10.063-14.969,11.9
+							C29.627,49.672,27.31,50,24.99,50H24.988z"/>
+						<path class="svgInvert" fill="#737373" d="M27.568,19.735c-2.906-1.419-6.414-0.214-7.834,2.693c-1.421,2.907-0.215,6.415,2.691,7.834
+							c2.906,1.421,6.418,0.218,7.838-2.689C31.685,24.666,30.478,21.156,27.568,19.735z"/>
+						<path class="svgInvert" fill="#737373" d="M24.942,34.905c-6.708,0-12.904-3.38-16.571-9.042c-0.343-0.527-0.342-1.207,0-1.734
+							c3.67-5.657,9.865-9.034,16.571-9.034c6.94,0,13.182,3.317,16.694,8.875c0.329,0.521,0.329,1.185,0,1.705
+							C37.982,31.455,31.74,34.905,24.942,34.905z M11.648,24.998c3.129,4.225,8.023,6.717,13.294,6.717c5.354,0,10.299-2.557,13.42-6.89
+							c-3.006-4.114-7.946-6.541-13.42-6.541C19.673,18.284,14.779,20.774,11.648,24.998z"/>
+					</g>
+				</svg>			
+				
+				<svg width="50px" height="50px" viewBox="0 0 50 50" class="videoBtn" data-disabled="true">
+					<g>
+						<path class="svgCircle" fill="#FFFFFF" d="
+						M24.988,50C13.9,49.998,4.023,42.543,0.969,31.877C-2.823,18.632,4.869,4.77,18.115,0.972C20.367,0.329,22.685,0,25.006,0
+						c11.085,0,20.96,7.453,24.014,18.111c1.839,6.423,1.071,13.174-2.167,19.014c-3.237,5.836-8.557,10.063-14.97,11.902
+						C29.627,49.67,27.31,50,24.991,50H24.988z"/>
+						<path class="svgInvert" fill="#737373" d="M36.138,23.493l-4.966,3.898v-2.298c0-1.575-1.28-2.85-2.854-2.85H14.97c-1.576,0-2.852,1.274-2.852,2.85
+							v9.248c0,1.572,1.275,2.854,2.852,2.854h13.349c1.573,0,2.854-1.281,2.854-2.854v-2.301l4.966,3.9
+							c0.772,0.607,1.744-0.154,1.744-1.369v-9.708C37.882,23.647,36.91,22.885,36.138,23.493z"/>
+						<circle class="svgInvert" fill="#737373" cx="16.85" cy="16.861" r="4.054"/>
+						<path class="svgInvert" fill="#737373" d="M25.896,20.916c2.236,0,4.051-1.815,4.051-4.056c0-2.241-1.814-4.053-4.051-4.053
+							c-2.241,0-4.054,1.812-4.054,4.053C21.843,19.1,23.655,20.916,25.896,20.916z"/>
+					</g>
+				</svg> -->
+				
+				
+				
+				
+			
+			
+			
+			
+			</div>
+			
+			<div class="mainGroupRight">
+				
+				<div class="vocabularyBtn" data-type="VC" data-disabled="true">
+					<svg width="65px" height="65px" viewBox="0 0 65 65">
+						<polygon fill="#ffffff" points="39.3,46.8 42.3,48.8 42.3,37.3 36.4,37.3 36.4,48.8    "/>
+						<path fill="#ffffff" d="M29.2,22.5L29.2,22.5c-0.1,0-0.3,0.7-0.4,1l-1.2,2.8H30l-0.6-2.8C29.3,23.3,29.2,22.5,29.2,22.5z"/>
+						<path fill="#ffffff" d="M37.7,24.1c-0.9,0-1.3,0.8-1.2,2.4c0.1,1.5,0.5,2.4,1.4,2.4c0.6,0,1-0.4,1.3-0.9l-0.3-2.8     C38.7,24.6,38.2,24.1,37.7,24.1z"/>
+						<path fill="#ffffff" d="M47.6,34.8c0.3-0.4,0.3-0.8,0.2-1.2L43.9,18c-0.4-1.3-1.6-2.3-3-2.3H24.7c-1.4,0-2.6,0.9-3,2.3     c-0.3,0.9-4.8,18-5.1,18.8c-0.2,0.7-0.3,1.3-0.3,2.2c0,3.1,2,5.6,4.4,5.6h24.9c1.1,0,2-0.9,2-2H20.7c-1.3,0-2.4-1.6-2.4-3.6     c0-1.9,1.1-3.6,2.4-3.6h25.8C46.9,35.4,47.3,35.2,47.6,34.8z M32.7,30.7h-0.7c-0.5,0-0.8-0.1-0.9-0.3l-0.5-1.9h-3.8l-0.9,1.9     c-0.1,0.2-0.4,0.3-0.8,0.3h-0.7c-0.7,0-1-0.1-0.9-0.4c0-0.1,0.1-0.2,0.1-0.3l4.9-10.2c0.1-0.3,0.4-0.3,0.8-0.3h0.7     c0.4,0,0.7,0.1,0.7,0.3l2.9,10.2c0,0.1,0.1,0.2,0.1,0.3C33.5,30.6,33.2,30.7,32.7,30.7z M40.2,30.7c-0.5,0-0.6-0.7-0.8-1.1     c-0.3,0.7-1.1,1.2-2.1,1.2c-1.8,0-3.1-1.5-3.1-4.3c0-2.6,1-4.3,2.8-4.3c0.9,0,1.6,0.7,1.9,1.1l0-0.4c0-0.3,0-0.7,0.6-0.7h0.4     c0.6,0,0.9,0.2,0.9,0.5l0.7,5c0.2,1.6,0.5,2,0.5,2.3C42.1,30.6,40.6,30.7,40.2,30.7z"/>
+					</svg>
+				</div>
+				
+				<div class="txtmcBtn" data-disabled="true">
+					<svg width="65px" height="65px" viewBox="0 0 65 65">
+						<path style="transform: translate(-2px, 0px);" d="M44.3,40.9c-0.4-0.5-0.4-1.3,0.1-1.8c0,0,4.6-5.3,4.6-9.4C49,22.1,41.8,16,33,16c-8.8,0-15.9,6.1-15.9,13.7    c0,7.6,7.1,13.7,15.9,13.7c1.9,0,4.3-0.6,4.3-0.6c0.6-0.1,1.6-0.1,2.2,0.2l7.8,3.2c0.6,0.2,1.1,0.3,1.1,0.2c0-0.1-0.3-0.7-0.7-1.2    L44.3,40.9z M26.6,24.5h12.7c0.4,0,0.8,0.4,0.8,0.8c0,0.5-0.4,0.8-0.8,0.8H26.6c-0.4,0-0.8-0.4-0.8-0.8    C25.8,24.9,26.1,24.5,26.6,24.5z M26.6,33.1h12.7c0.4,0,0.8,0.4,0.8,0.8c0,0.5-0.4,0.8-0.8,0.8H26.6c-0.4,0-0.8-0.4-0.8-0.8    C25.8,33.5,26.1,33.1,26.6,33.1z M23.5,28.9h19.1c0.4,0,0.8,0.4,0.8,0.8c0,0.5-0.4,0.8-0.8,0.8H23.5c-0.5,0-0.8-0.4-0.8-0.8    C22.7,29.3,23.1,28.9,23.5,28.9z" fill="#ffffff"/>
+					</svg>
+				</div>
+				
+				<div class="referenceBtn" data-disabled="true">
+					<svg width="65px" height="65px" viewBox="0 0 65 65">
+						<path style="transform: translate(-2px, 0px);" fill="#ffffff" d="M44.8,14c3.4,1.6,4.6,5.5,2.9,9L37.3,44.6c-2.3,4.8-7.4,6.8-11.9,4.6C21,47,19.3,41.8,21.6,37l8.5-17.7     c0.3-0.5,0.9-0.8,1.4-0.5c0.5,0.3,0.8,0.9,0.5,1.5l-8.5,17.7c-1.8,3.7-0.6,7.6,2.8,9.3c3.4,1.6,7.2,0.1,9-3.6l10.4-21.6     c1.2-2.4,0.4-5-1.9-6.1c-2.2-1.1-4.8-0.1-6,2.3L31,32.5c-0.5,1.2-0.1,2.5,1,3c1.1,0.5,2.4,0.1,2.9-1.1L40,24     c0.3-0.5,0.9-0.8,1.5-0.5c0.5,0.3,0.8,0.9,0.5,1.4l-5,10.4c-1.1,2.2-3.7,3.1-5.9,2.1c-2.2-1.1-3.1-3.7-2-5.9l6.9-14.3     C37.6,13.8,41.5,12.4,44.8,14z"/>
+					</svg>
+				</div>
+				<!-- <svg width="50px" height="50px" viewBox="0 0 50 50" class="vocabularyBtn" data-type="VC" data-disabled="true">
+					<g>
+						<path class="svgCircle" fill="white" d="
+						M24.988,50C13.9,49.998,4.023,42.544,0.969,31.877c-3.792-13.244,3.9-27.106,17.146-30.904C20.367,0.329,22.685,0,25.006,0
+						c11.085,0,20.96,7.453,24.014,18.111c1.839,6.423,1.071,13.174-2.167,19.014c-3.237,5.837-8.557,10.063-14.97,11.902
+						C29.627,49.671,27.31,50,24.991,50H24.988z"/>
+
+						<polygon class="svgInvert" fill="#737373" points="31.655,39.045 34.971,40.945 34.971,29.491 28.42,29.491 28.42,40.945 	"/>
+						<path class="svgInvert" fill="#737373" d="M22.268,16.391h-0.054c0,0-0.195,0.521-0.305,0.775l-1.146,2.497h2.195l-0.578-2.497
+							C22.343,16.971,22.268,16.391,22.268,16.391z"/>
+						<path class="svgInvert" fill="#737373" d="M30.364,17.505c-0.869,0-1.253,0.742-1.182,2.254c0.068,1.464,0.509,2.25,1.348,2.25
+							c0.588,0,0.977-0.424,1.209-0.89l-0.262-2.69C31.258,17.915,30.8,17.505,30.364,17.505z"/>
+						<path class="svgInvert" fill="#737373" d="M39.735,27.489c0.254-0.332,0.335-0.68,0.223-1.083l-3.712-14.625c-0.36-1.282-1.532-1.941-2.865-1.941
+							H17.995c-1.315,0-2.458,0.68-2.848,1.973c-0.259,0.849-4.599,17.015-4.824,17.802c-0.195,0.672-0.33,1.557-0.33,2.422
+							c0,2.922,1.858,5.642,4.145,5.642h23.675c1.038,0,1.882-1.638,1.882-3.275H14.138c-1.227,0-2.262-1.427-2.262-3.272
+							c0-1.853,1.035-3.275,2.262-3.275h24.537C39.091,27.854,39.483,27.825,39.735,27.489z M25.533,22.939h-0.697
+							c-0.46,0-0.804,0.185-0.871-0.055l-0.511-1.583h-3.592l-0.879,1.583c-0.114,0.226-0.398,0.055-0.779,0.055h-0.635
+							c-0.664,0-0.944,0.284-0.903,0.067c0.014-0.073,0.064,0.039,0.117-0.069l4.659-9.609c0.105-0.239,0.396-0.213,0.764-0.213h0.66
+							c0.371,0,0.644,0.073,0.703,0.317l2.721,9.708c0.027,0.106,0.044-0.207,0.044-0.134C26.329,23.224,26.09,22.939,25.533,22.939z
+							 M32.72,23.729c-0.509,0-0.604-0.635-0.736-1.028c-0.296,0.649-1.034,1.136-2.02,1.136c-1.715,0-2.974-1.451-2.982-4.078
+							c-0.011-2.463,0.932-4.063,2.658-4.063c0.817,0,1.536,0.62,1.826,1.042l0.008-0.029c0.007-0.317-0.034-0.317,0.531-0.317h0.378
+							c0.569,0,0.835-0.136,0.88,0.181l0.67,4.638c0.217,1.554,0.446,1.796,0.494,2.115C34.476,23.685,33.114,23.729,32.72,23.729z"/>
+					</g>
+				</svg> 
+
+				<svg width="50px" height="50px" viewBox="0 0 50 50" class="txtmcBtn" data-disabled="true" >
+					<g>
+						 <path class="svgCircle" fill="white" d="
+						M24.988,50C13.9,49.998,4.023,42.544,0.969,31.877c-3.792-13.244,3.9-27.106,17.146-30.904C20.367,0.329,22.685,0,25.006,0
+						c11.085,0,20.96,7.453,24.014,18.111c1.839,6.423,1.071,13.174-2.167,19.014c-3.237,5.837-8.557,10.063-14.97,11.902
+						C29.627,49.671,27.31,50,24.991,50H24.988z"/>
+
+						<path class="svgInvert" fill="#737373" d="M36.56,34.873c-0.405-0.525-0.379-1.368,0.061-1.867c0,0,4.739-5.424,4.739-9.622
+							c0-7.754-7.325-14.039-16.36-14.039c-9.033,0-16.359,6.285-16.359,14.039c0,7.76,7.326,14.049,16.359,14.049
+							c1.965,0,4.404-0.568,4.404-0.568c0.651-0.151,1.68-0.064,2.297,0.191l7.982,3.319c0.611,0.256,1.113,0.354,1.113,0.224
+							c0-0.127-0.338-0.667-0.742-1.192L36.56,34.873z M18.37,18.064h13.014c0.463,0,0.834,0.376,0.834,0.836
+							c0,0.462-0.371,0.836-0.834,0.836H18.37c-0.458,0-0.834-0.374-0.834-0.836C17.536,18.44,17.912,18.064,18.37,18.064z M18.37,26.944
+							h13.014c0.463,0,0.834,0.376,0.834,0.835c0,0.464-0.371,0.837-0.834,0.837H18.37c-0.458,0-0.834-0.373-0.834-0.837
+							C17.536,27.32,17.912,26.944,18.37,26.944z M15.244,22.592h19.56c0.462,0,0.836,0.376,0.836,0.837c0,0.462-0.374,0.835-0.836,0.835
+							h-19.56c-0.464,0-0.837-0.373-0.837-0.835C14.407,22.968,14.78,22.592,15.244,22.592z"/>
+					</g>
+				</svg>				
+
+				<svg width="50px" height="50px" viewBox="0 0 50 50" class="referenceBtn" data-disabled="true">
+					<g>
+						<path class="svgCircle" fill="white" d="
+							M24.988,50C13.9,49.998,4.023,42.545,0.968,31.877c-3.792-13.244,3.9-27.106,17.146-30.904C20.367,0.33,22.684,0,25.005,0
+							C36.092,0,45.967,7.454,49.02,18.112c1.84,6.423,1.072,13.173-2.166,19.013c-3.238,5.838-8.557,10.064-14.971,11.902
+							C29.627,49.672,27.311,50,24.991,50H24.988z"/>
+
+						<path class="svgInvert" fill="#737373" d="M34.541,8.561c3.119,1.506,4.277,5.113,2.697,8.386l-9.646,20.026c-2.139,4.441-6.883,6.273-11.045,4.268
+							c-4.145-2.004-5.661-6.865-3.525-11.301l7.92-16.44c0.24-0.501,0.844-0.722,1.346-0.479c0.501,0.243,0.719,0.852,0.474,1.362
+							L14.839,30.82c-1.664,3.449-0.568,7.066,2.588,8.598c3.17,1.521,6.68,0.133,8.348-3.32l9.646-20.028
+							c1.074-2.231,0.326-4.678-1.76-5.677c-2.074-1.001-4.455-0.068-5.529,2.155l-6.397,13.258c-0.511,1.068-0.113,2.277,0.908,2.77
+							c1.02,0.492,2.219,0.057,2.725-0.998l4.676-9.688c0.24-0.502,0.85-0.714,1.352-0.47c0.5,0.243,0.711,0.848,0.473,1.346
+							l-4.672,9.695c-1,2.068-3.393,2.922-5.434,1.945c-2.044-0.986-2.855-3.393-1.85-5.471l6.397-13.266
+							C27.895,8.404,31.432,7.066,34.541,8.561z"/>
+					</g>
+				</svg>-->
+			
+				
+			
+
+			</div>
+			
+			<div class="modulesMoreSpread">
+				<div class="modulesMore">
+					<span class="modulesTrigger">
+					<svg x="0px" y="0px" width="23px" height="13px" style="margin:0px 0px 4px 18px;transform: scale(1.3);" viewbox="0 0 23 13">
+						<path fill="#000000" d="M13.392,1.938l8.928,8.929c0.468,0.468,0.468,1.226,0,1.694c-0.468,0.466-1.226,0.466-1.694,0L11.5,3.436
+						l-9.125,9.125c-0.235,0.233-0.54,0.351-0.848,0.351c-0.306,0-0.611-0.117-0.847-0.351c-0.468-0.468-0.468-1.226,0-1.693
+						l8.928-8.928L11.5,0.089L13.392,1.938z"/>	
+					</svg>
+					<span>Modules & more</span>
+					</span>
+					<div class="modulesExtra">
+
+						
+						
+						
+						
+						<div class="expandL2" data-extramodule="">
+							<span>Modules 1-2</span>
+							<div class="modulesExtraSub">
+								<div data-extraL2="SB">
+									<span>Student's Book</span>
+									<div class="modulesExtraSubL2">
+										<span data-extramoduleL2="9">Story 1</span>
+										<span data-extramoduleL2="10">Song</span>
+									</div>
+								</div>
+								<div data-extraL2="WB">
+									<span>Workbook</span>
+									<div class="modulesExtraSubL2">
+										<span data-extramoduleL2="9">Story 1</span>
+										<span data-extramoduleL2="10">Super moves 1</span>
+										
+									</div>
+								</div>
+								
+							</div>
+						</div>
+
+						
+
+						
+
+					</div>
+				</div>
+			</div>
+			
+		
+			<svg width="55px" height="55px" viewBox="0 0 55 55" data-frame="previous">
+				<path fill="#ffffff" style="transform: translate(-6px, -5px);" d="M26.3,21.2c4.8-3.4,5.3-3.3,7.2-4.1c1.2-0.5,3.1-1.1,3.1,4.6c0,0.6,0,1.3,0,1.9c4.2-0.3,9.5-0.4,11.7,0.2   c3.9,1.1,0.8,5.2,0.7,9.9c-0.1,5.1,3.4,7.7-0.8,8.5c-2.5,0.5-8,0-12.6-0.7c0.3,3.6,0.4,5.4-1.9,5.5c-2.8,0.1-17.8-11.5-18.7-14.7   C14.4,29.8,20.8,25,26.3,21.2z"/>
+			</svg>
+			<svg width="55px" height="55px" viewBox="0 0 55 55" data-frame="next">
+				<path fill="#ffffff" style="transform: translate(-4px, -5px);" d="M39,21.2c-4.8-3.4-5.3-3.3-7.2-4.1c-1.2-0.5-3.1-1.1-3.1,4.6c0,0.6,0,1.3,0,1.9c-4.2-0.3-9.5-0.4-11.7,0.2   c-3.9,1.1-0.8,5.2-0.7,9.9c0.1,5.1-3.4,7.7,0.8,8.5c2.5,0.5,8,0,12.6-0.7c-0.3,3.6-0.4,5.4,1.9,5.5c2.8,0.1,17.8-11.5,18.7-14.7   C51,29.8,44.6,25,39,21.2z"/>
+			</svg>
+			
+			
+			
+			
+					
+				
+				<a href="http://www.mmpublications.com/" target="_blank">
+				<svg width="140px" height="70px" viewBox="0 0 100 50" >
+					<g>
+						<path fill="#FF0000" d="M48.455,18.076c0.014-4.09,3.332-7.435,7.424-7.435c4.104,0,7.43,3.325,7.43,7.427v14.719
+							c-1.814-2.057-4.472-3.357-7.43-3.357c-2.955,0-5.609,1.301-7.424,3.354V18.076z M45.989,18.076v14.708
+							c-1.813-2.053-4.469-3.354-7.426-3.354c-2.958,0-5.612,1.301-7.426,3.357V18.068c0-4.102,3.324-7.427,7.426-7.427
+							C42.656,10.641,45.975,13.986,45.989,18.076 M48.682,37.404c0.818-3.215,3.73-5.592,7.197-5.592c3.47,0,6.378,2.359,7.194,5.572
+							c0.137,0.613,0.669,1.053,1.323,1.053c0.76,0,1.375-0.615,1.375-1.375V18.108c0-5.432-4.437-9.851-9.893-9.851
+							c-3.721,0-6.969,2.06-8.656,5.095c-1.688-3.035-4.937-5.095-8.659-5.095c-5.454,0-9.89,4.419-9.89,9.851v18.955
+							c0,0.76,0.6,1.375,1.359,1.375c0.643,0,1.181-0.439,1.333-1.033c0.817-3.215,3.729-5.592,7.197-5.592s6.382,2.377,7.2,5.592
+							c0.211,0.602,0.774,1.033,1.451,1.033C47.893,38.438,48.466,38.004,48.682,37.404"/>
+					</g>
+					<rect x="-0.135" y="0" fill="none" width="100" height="50"/>
+				</svg>
+			</a>
+				
+				
+				
+				
+				
+			<div class='blockPanel'></div>
+		</div>	
+</div>
+
+
+</body>
+</html>
